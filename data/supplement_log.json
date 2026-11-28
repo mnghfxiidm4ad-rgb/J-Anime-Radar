@@ -1,42 +1,6 @@
 {
   "entries": [
     {
-      "mal_id": 64503,
-      "slug": "recommended-mission-yozakura-family-season-2-part-2",
-      "kind": "offrank",
-      "posted_at": "2026-10-29T22:05:05Z"
-    },
-    {
-      "mal_id": 62524,
-      "slug": "recommended-i-m-looking-for-a-zombie",
-      "kind": "offrank",
-      "posted_at": "2026-10-29T22:08:55Z"
-    },
-    {
-      "mal_id": 54344,
-      "slug": "recommended-mahou-shoujo-ikusei-keikaku-restart",
-      "kind": "offrank",
-      "posted_at": "2026-10-29T22:12:43Z"
-    },
-    {
-      "mal_id": 63751,
-      "slug": "recommended-tank-chair",
-      "kind": "offrank",
-      "posted_at": "2026-10-29T23:04:52Z"
-    },
-    {
-      "mal_id": 61140,
-      "slug": "recommended-suikoden-the-anime",
-      "kind": "offrank",
-      "posted_at": "2026-10-29T23:08:00Z"
-    },
-    {
-      "mal_id": 62696,
-      "slug": "recommended-super-psychic-policeman-chojo",
-      "kind": "offrank",
-      "posted_at": "2026-10-29T23:11:39Z"
-    },
-    {
       "mal_id": 63489,
       "slug": "recommended-red-river",
       "kind": "offrank",
@@ -335,7 +299,25 @@
       "slug": "recommended-please-excuse-my-younger-brothers-20261128",
       "kind": "offrank",
       "posted_at": "2026-11-28T21:56:16Z"
+    },
+    {
+      "mal_id": 59204,
+      "slug": "recommended-magic-knight-rayearth-2026-20261128",
+      "kind": "offrank",
+      "posted_at": "2026-11-28T23:12:59Z"
+    },
+    {
+      "mal_id": 64503,
+      "slug": "recommended-mission-yozakura-family-season-2-part-2-20261128",
+      "kind": "offrank",
+      "posted_at": "2026-11-28T23:18:26Z"
+    },
+    {
+      "mal_id": 62524,
+      "slug": "recommended-i-m-looking-for-a-zombie-20261128",
+      "kind": "offrank",
+      "posted_at": "2026-11-28T23:22:45Z"
     }
   ],
-  "updated_at": "2026-11-28T21:56:16Z"
+  "updated_at": "2026-11-28T23:22:45Z"
 }
