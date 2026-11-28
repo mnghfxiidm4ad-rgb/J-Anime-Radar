@@ -1,6 +1,6 @@
 {
   "season": "2026-SUMMER",
-  "updated_at": "2026-11-28T09:58:05Z",
+  "updated_at": "2026-11-28T21:51:20Z",
   "anime": {
     "59193": {
       "title": "Mushoku Tensei: Jobless Reincarnation Season 3",
@@ -1299,6 +1299,11 @@
           "slug": "black-clover-season-2-ep8",
           "source": "gemini",
           "generated_at": "2026-11-21T20:41:58Z"
+        },
+        "9": {
+          "slug": "black-clover-season-2-ep9",
+          "source": "gemini",
+          "generated_at": "2026-11-28T21:51:08Z"
         }
       }
     },

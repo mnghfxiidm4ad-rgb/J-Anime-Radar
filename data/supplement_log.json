@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "mal_id": 59204,
-      "slug": "recommended-magic-knight-rayearth-2026",
-      "kind": "offrank",
-      "posted_at": "2026-10-29T20:04:29Z"
-    },
-    {
       "mal_id": 64503,
       "slug": "recommended-mission-yozakura-family-season-2-part-2",
       "kind": "offrank",
@@ -329,7 +323,19 @@
       "slug": "recommended-the-vermilion-mask-20261128",
       "kind": "offrank",
       "posted_at": "2026-11-28T10:14:33Z"
+    },
+    {
+      "mal_id": 62753,
+      "slug": "recommended-even-though-i-m-a-super-timid-noble-girl-i-accepted-the-bet-from-my-cu-20261128",
+      "kind": "offrank",
+      "posted_at": "2026-11-28T21:54:32Z"
+    },
+    {
+      "mal_id": 63061,
+      "slug": "recommended-please-excuse-my-younger-brothers-20261128",
+      "kind": "offrank",
+      "posted_at": "2026-11-28T21:56:16Z"
     }
   ],
-  "updated_at": "2026-11-28T10:14:33Z"
+  "updated_at": "2026-11-28T21:56:16Z"
 }
