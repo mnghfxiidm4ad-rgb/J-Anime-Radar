@@ -1,42 +1,6 @@
 {
   "entries": [
     {
-      "mal_id": 64326,
-      "slug": "recommended-the-seven-knights-of-the-marronnier-kingdom",
-      "kind": "offrank",
-      "posted_at": "2026-10-30T21:44:46Z"
-    },
-    {
-      "mal_id": 64505,
-      "slug": "recommended-ace-of-diamond-act-ii-season-2-part-2",
-      "kind": "offrank",
-      "posted_at": "2026-10-30T21:47:11Z"
-    },
-    {
-      "mal_id": 1,
-      "slug": "recommended-cowboy-bebop-20261030",
-      "kind": "archive",
-      "posted_at": "2026-10-30T21:47:59Z"
-    },
-    {
-      "mal_id": 30,
-      "slug": "recommended-neon-genesis-evangelion",
-      "kind": "archive",
-      "posted_at": "2026-10-30T22:43:25Z"
-    },
-    {
-      "mal_id": 5114,
-      "slug": "recommended-fullmetal-alchemist-brotherhood",
-      "kind": "archive",
-      "posted_at": "2026-10-30T22:50:33Z"
-    },
-    {
-      "mal_id": 9253,
-      "slug": "recommended-steins-gate",
-      "kind": "archive",
-      "posted_at": "2026-10-30T22:57:53Z"
-    },
-    {
       "mal_id": 52991,
       "slug": "recommended-frieren-beyond-journey-s-end",
       "kind": "archive",
@@ -323,7 +287,25 @@
       "slug": "recommended-red-river-20261129",
       "kind": "offrank",
       "posted_at": "2026-11-29T10:17:53Z"
+    },
+    {
+      "mal_id": 62907,
+      "slug": "recommended-uncle-s-obsession-with-cute-things-20261129",
+      "kind": "offrank",
+      "posted_at": "2026-11-29T23:21:23Z"
+    },
+    {
+      "mal_id": 62696,
+      "slug": "recommended-super-psychic-policeman-chojo-20261129",
+      "kind": "offrank",
+      "posted_at": "2026-11-29T23:23:32Z"
+    },
+    {
+      "mal_id": 63753,
+      "slug": "recommended-from-far-away-20261129",
+      "kind": "offrank",
+      "posted_at": "2026-11-29T23:26:08Z"
     }
   ],
-  "updated_at": "2026-11-29T10:17:53Z"
+  "updated_at": "2026-11-29T23:26:08Z"
 }
