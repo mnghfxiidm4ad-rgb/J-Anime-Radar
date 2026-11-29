@@ -1,6 +1,6 @@
 {
   "season": "2026-SUMMER",
-  "updated_at": "2026-11-29T10:10:36Z",
+  "updated_at": "2026-11-29T22:22:01Z",
   "anime": {
     "59193": {
       "title": "Mushoku Tensei: Jobless Reincarnation Season 3",
@@ -1054,6 +1054,11 @@
           "slug": "overgeared-ep9",
           "source": "gemini",
           "generated_at": "2026-11-22T21:33:11Z"
+        },
+        "10": {
+          "slug": "overgeared-ep10",
+          "source": "gemini",
+          "generated_at": "2026-11-29T22:18:23Z"
         }
       }
     },
@@ -1254,6 +1259,11 @@
           "slug": "as-a-reincarnated-aristocrat-i-ll-use-my-appraisal-skill-to-rise-in-the-world-se-ep9",
           "source": "gemini",
           "generated_at": "2026-11-22T21:15:49Z"
+        },
+        "10": {
+          "slug": "as-a-reincarnated-aristocrat-i-ll-use-my-appraisal-skill-to-rise-in-the-world-se-ep10",
+          "source": "gemini",
+          "generated_at": "2026-11-29T22:04:32Z"
         }
       }
     },
@@ -1559,6 +1569,11 @@
           "slug": "i-m-dating-a-dark-summoner-ep8",
           "source": "gemini",
           "generated_at": "2026-11-22T21:00:20Z"
+        },
+        "9": {
+          "slug": "i-m-dating-a-dark-summoner-ep9",
+          "source": "gemini",
+          "generated_at": "2026-11-29T21:55:28Z"
         }
       }
     },
@@ -1599,6 +1614,11 @@
           "slug": "reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship-ep8",
           "source": "gemini",
           "generated_at": "2026-11-22T21:48:27Z"
+        },
+        "9": {
+          "slug": "reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship-ep9",
+          "source": "gemini",
+          "generated_at": "2026-11-29T22:21:49Z"
         }
       }
     },
@@ -1794,6 +1814,11 @@
           "slug": "dragon-ball-super-beerus-ep7",
           "source": "gemini",
           "generated_at": "2026-11-22T21:40:47Z"
+        },
+        "8": {
+          "slug": "dragon-ball-super-beerus-ep8",
+          "source": "gemini",
+          "generated_at": "2026-11-29T22:19:33Z"
         }
       }
     },
