@@ -2,7 +2,7 @@
   "source": "anilist",
   "source_label": "AniList popularity among currently airing TV/ONA, including 2-cour titles that started last season. Not a Japanese TV ratings chart.",
   "desk_size": 30,
-  "updated_at": "2026-11-29T00:07:10Z",
+  "updated_at": "2026-11-29T10:10:36Z",
   "items": [
     {
       "rank": 1,
@@ -29,7 +29,7 @@
     {
       "rank": 3,
       "title": "The Exiled Heavy Knight Knows How to Game the System",
-      "score": 67,
+      "score": 68,
       "mal_id": 59741,
       "latest": 22,
       "next_episode": 23,
@@ -97,9 +97,9 @@
       "title": "Blue Box Season 2",
       "score": 81,
       "mal_id": 61323,
-      "latest": 7,
-      "next_episode": 8,
-      "next_airing_at": 1795937400,
+      "latest": 8,
+      "next_episode": 9,
+      "next_airing_at": 1796542200,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
@@ -128,7 +128,7 @@
     {
       "rank": 12,
       "title": "Tokyo Revengers: War of the Three Titans Arc",
-      "score": 77,
+      "score": 78,
       "mal_id": 59088,
       "latest": 9,
       "next_episode": 10,
@@ -218,9 +218,9 @@
       "title": "Aoashi Season 2",
       "score": 81,
       "mal_id": 61603,
-      "latest": 8,
-      "next_episode": 9,
-      "next_airing_at": 1795939200,
+      "latest": 9,
+      "next_episode": 10,
+      "next_airing_at": 1796544000,
       "latest_episode_aired": null,
       "origin": "anilist"
     },

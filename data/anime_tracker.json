@@ -1,6 +1,6 @@
 {
   "season": "2026-SUMMER",
-  "updated_at": "2026-11-29T00:07:10Z",
+  "updated_at": "2026-11-29T10:10:36Z",
   "anime": {
     "59193": {
       "title": "Mushoku Tensei: Jobless Reincarnation Season 3",
@@ -1344,6 +1344,11 @@
           "slug": "blue-box-season-2-ep7",
           "source": "gemini",
           "generated_at": "2026-11-22T10:03:54Z"
+        },
+        "8": {
+          "slug": "blue-box-season-2-ep8",
+          "source": "gemini",
+          "generated_at": "2026-11-29T10:10:24Z"
         }
       }
     },
@@ -1479,6 +1484,11 @@
           "slug": "aoashi-season-2-ep8",
           "source": "gemini",
           "generated_at": "2026-11-22T09:47:13Z"
+        },
+        "9": {
+          "slug": "aoashi-season-2-ep9",
+          "source": "gemini",
+          "generated_at": "2026-11-29T10:05:01Z"
         }
       }
     },
