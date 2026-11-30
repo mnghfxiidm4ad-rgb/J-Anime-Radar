@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "mal_id": 52991,
-      "slug": "recommended-frieren-beyond-journey-s-end",
-      "kind": "archive",
-      "posted_at": "2026-10-31T08:18:30Z"
-    },
-    {
-      "mal_id": 19,
-      "slug": "recommended-monster",
-      "kind": "archive",
-      "posted_at": "2026-10-31T08:22:20Z"
-    },
-    {
-      "mal_id": 11061,
-      "slug": "recommended-hunter-x-hunter",
-      "kind": "archive",
-      "posted_at": "2026-10-31T08:29:34Z"
-    },
-    {
       "mal_id": 47917,
       "slug": "recommended-bocchi-the-rock",
       "kind": "archive",
@@ -323,7 +305,19 @@
       "slug": "recommended-cowboy-bebop-20261130",
       "kind": "archive",
       "posted_at": "2026-11-30T01:23:50Z"
+    },
+    {
+      "mal_id": 30,
+      "slug": "recommended-neon-genesis-evangelion-20261130",
+      "kind": "archive",
+      "posted_at": "2026-11-30T11:41:00Z"
+    },
+    {
+      "mal_id": 5114,
+      "slug": "recommended-fullmetal-alchemist-brotherhood-20261130",
+      "kind": "archive",
+      "posted_at": "2026-11-30T11:57:46Z"
     }
   ],
-  "updated_at": "2026-11-30T01:23:50Z"
+  "updated_at": "2026-11-30T11:57:46Z"
 }

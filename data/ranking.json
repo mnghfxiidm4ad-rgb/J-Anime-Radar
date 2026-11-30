@@ -2,7 +2,7 @@
   "source": "anilist",
   "source_label": "AniList popularity among currently airing TV/ONA, including 2-cour titles that started last season. Not a Japanese TV ratings chart.",
   "desk_size": 30,
-  "updated_at": "2026-11-30T00:55:50Z",
+  "updated_at": "2026-11-30T11:24:39Z",
   "items": [
     {
       "rank": 1,
@@ -95,7 +95,7 @@
     {
       "rank": 9,
       "title": "Blue Box Season 2",
-      "score": 81,
+      "score": 82,
       "mal_id": 61323,
       "latest": 8,
       "next_episode": 9,
@@ -171,23 +171,23 @@
     },
     {
       "rank": 16,
-      "title": "Dragon Ball Super: Beerus",
-      "score": 80,
-      "mal_id": 63367,
-      "latest": 8,
-      "next_episode": 9,
-      "next_airing_at": 1796566500,
-      "latest_episode_aired": null,
-      "origin": "anilist"
-    },
-    {
-      "rank": 17,
       "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
       "score": 69,
       "mal_id": 60948,
       "latest": 9,
       "next_episode": 10,
       "next_airing_at": 1796560200,
+      "latest_episode_aired": null,
+      "origin": "anilist"
+    },
+    {
+      "rank": 17,
+      "title": "Dragon Ball Super: Beerus",
+      "score": 80,
+      "mal_id": 63367,
+      "latest": 8,
+      "next_episode": 9,
+      "next_airing_at": 1796566500,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
@@ -215,23 +215,23 @@
     },
     {
       "rank": 20,
-      "title": "Aoashi Season 2",
-      "score": 81,
-      "mal_id": 61603,
-      "latest": 9,
-      "next_episode": 10,
-      "next_airing_at": 1796544000,
-      "latest_episode_aired": null,
-      "origin": "anilist"
-    },
-    {
-      "rank": 21,
       "title": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!",
       "score": 62,
       "mal_id": 62922,
       "latest": 9,
       "next_episode": 10,
       "next_airing_at": 1796488200,
+      "latest_episode_aired": null,
+      "origin": "anilist"
+    },
+    {
+      "rank": 21,
+      "title": "Aoashi Season 2",
+      "score": 81,
+      "mal_id": 61603,
+      "latest": 9,
+      "next_episode": 10,
+      "next_airing_at": 1796544000,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
@@ -281,23 +281,23 @@
     },
     {
       "rank": 26,
-      "title": "PSYREN",
-      "score": 69,
-      "mal_id": 63098,
-      "latest": 6,
-      "next_episode": 7,
-      "next_airing_at": 1796652000,
-      "latest_episode_aired": null,
-      "origin": "anilist"
-    },
-    {
-      "rank": 27,
       "title": "The Cold Sato-san is Only Sweet to Me",
       "score": 66,
       "mal_id": 63754,
       "latest": 8,
       "next_episode": 9,
       "next_airing_at": 1796130000,
+      "latest_episode_aired": null,
+      "origin": "anilist"
+    },
+    {
+      "rank": 27,
+      "title": "PSYREN",
+      "score": 69,
+      "mal_id": 63098,
+      "latest": null,
+      "next_episode": 7,
+      "next_airing_at": 1796652000,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
