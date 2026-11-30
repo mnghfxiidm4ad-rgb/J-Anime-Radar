@@ -305,7 +305,25 @@
       "slug": "recommended-from-far-away-20261129",
       "kind": "offrank",
       "posted_at": "2026-11-29T23:26:08Z"
+    },
+    {
+      "mal_id": 64326,
+      "slug": "recommended-the-seven-knights-of-the-marronnier-kingdom-20261130",
+      "kind": "offrank",
+      "posted_at": "2026-11-30T01:02:51Z"
+    },
+    {
+      "mal_id": 64505,
+      "slug": "recommended-ace-of-diamond-act-ii-season-2-part-2-20261130",
+      "kind": "offrank",
+      "posted_at": "2026-11-30T01:16:41Z"
+    },
+    {
+      "mal_id": 1,
+      "slug": "recommended-cowboy-bebop-20261130",
+      "kind": "archive",
+      "posted_at": "2026-11-30T01:23:50Z"
     }
   ],
-  "updated_at": "2026-11-29T23:26:08Z"
+  "updated_at": "2026-11-30T01:23:50Z"
 }
