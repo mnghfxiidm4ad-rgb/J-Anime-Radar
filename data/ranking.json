@@ -2,7 +2,7 @@
   "source": "anilist",
   "source_label": "AniList popularity among currently airing TV/ONA, including 2-cour titles that started last season. Not a Japanese TV ratings chart.",
   "desk_size": 30,
-  "updated_at": "2026-12-01T08:45:44Z",
+  "updated_at": "2026-12-01T19:15:46Z",
   "items": [
     {
       "rank": 1,
@@ -86,9 +86,9 @@
       "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
       "score": 74,
       "mal_id": 63431,
-      "latest": 8,
-      "next_episode": 9,
-      "next_airing_at": 1796137200,
+      "latest": 9,
+      "next_episode": 10,
+      "next_airing_at": 1796742000,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
@@ -163,9 +163,9 @@
       "title": "Nia Liston: The Merciless Maiden",
       "score": 74,
       "mal_id": 63382,
-      "latest": 8,
-      "next_episode": 9,
-      "next_airing_at": 1796127900,
+      "latest": 9,
+      "next_episode": 10,
+      "next_airing_at": 1796732700,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
@@ -259,17 +259,6 @@
     },
     {
       "rank": 24,
-      "title": "A Wild Last Boss Appeared! Season 2",
-      "score": 74,
-      "mal_id": 63140,
-      "latest": 10,
-      "next_episode": 11,
-      "next_airing_at": 1796477400,
-      "latest_episode_aired": null,
-      "origin": "anilist"
-    },
-    {
-      "rank": 25,
       "title": "Full Clearing Another World under a Goddess with Zero Believers",
       "score": 65,
       "mal_id": 63292,
@@ -280,13 +269,24 @@
       "origin": "anilist"
     },
     {
+      "rank": 25,
+      "title": "A Wild Last Boss Appeared! Season 2",
+      "score": 74,
+      "mal_id": 63140,
+      "latest": 10,
+      "next_episode": 11,
+      "next_airing_at": 1796477400,
+      "latest_episode_aired": null,
+      "origin": "anilist"
+    },
+    {
       "rank": 26,
       "title": "The Cold Sato-san is Only Sweet to Me",
       "score": 66,
       "mal_id": 63754,
-      "latest": 8,
-      "next_episode": 9,
-      "next_airing_at": 1796130000,
+      "latest": 9,
+      "next_episode": 10,
+      "next_airing_at": 1796734800,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
