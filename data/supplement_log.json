@@ -1,18 +1,6 @@
 {
   "entries": [
     {
-      "mal_id": 205,
-      "slug": "recommended-samurai-champloo",
-      "kind": "archive",
-      "posted_at": "2026-11-01T09:11:34Z"
-    },
-    {
-      "mal_id": 1575,
-      "slug": "recommended-code-geass-lelouch-of-the-rebellion",
-      "kind": "archive",
-      "posted_at": "2026-11-01T09:15:32Z"
-    },
-    {
       "mal_id": 16498,
       "slug": "recommended-attack-on-titan",
       "kind": "archive",
@@ -305,7 +293,25 @@
       "slug": "recommended-bocchi-the-rock-20261201",
       "kind": "archive",
       "posted_at": "2026-12-01T08:29:33Z"
+    },
+    {
+      "mal_id": 457,
+      "slug": "recommended-mushi-shi-20261201",
+      "kind": "archive",
+      "posted_at": "2026-12-01T08:59:52Z"
+    },
+    {
+      "mal_id": 339,
+      "slug": "recommended-serial-experiments-lain-20261201",
+      "kind": "archive",
+      "posted_at": "2026-12-01T09:10:57Z"
+    },
+    {
+      "mal_id": 1535,
+      "slug": "recommended-death-note-20261201",
+      "kind": "archive",
+      "posted_at": "2026-12-01T09:18:56Z"
     }
   ],
-  "updated_at": "2026-12-01T08:29:33Z"
+  "updated_at": "2026-12-01T09:18:56Z"
 }
