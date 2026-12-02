@@ -1,54 +1,6 @@
 {
   "entries": [
     {
-      "mal_id": 16498,
-      "slug": "recommended-attack-on-titan",
-      "kind": "archive",
-      "posted_at": "2026-11-01T21:23:47Z"
-    },
-    {
-      "mal_id": 44511,
-      "slug": "recommended-chainsaw-man",
-      "kind": "archive",
-      "posted_at": "2026-11-01T21:25:12Z"
-    },
-    {
-      "mal_id": 918,
-      "slug": "recommended-gintama",
-      "kind": "archive",
-      "posted_at": "2026-11-01T21:32:21Z"
-    },
-    {
-      "mal_id": 5081,
-      "slug": "recommended-bakemonogatari",
-      "kind": "archive",
-      "posted_at": "2026-11-01T22:36:35Z"
-    },
-    {
-      "mal_id": 22789,
-      "slug": "recommended-barakamon",
-      "kind": "archive",
-      "posted_at": "2026-11-01T22:40:41Z"
-    },
-    {
-      "mal_id": 4181,
-      "slug": "recommended-clannad-after-story",
-      "kind": "archive",
-      "posted_at": "2026-11-01T22:47:50Z"
-    },
-    {
-      "mal_id": 7785,
-      "slug": "recommended-the-tatami-galaxy",
-      "kind": "archive",
-      "posted_at": "2026-11-02T09:08:44Z"
-    },
-    {
-      "mal_id": 28851,
-      "slug": "recommended-a-silent-voice",
-      "kind": "archive",
-      "posted_at": "2026-11-02T09:11:18Z"
-    },
-    {
       "mal_id": 63801,
       "slug": "recommended-ranma1-2-2024-season-3",
       "kind": "offrank",
@@ -317,7 +269,25 @@
       "slug": "recommended-puella-magi-madoka-magica-20261201",
       "kind": "archive",
       "posted_at": "2026-12-01T19:26:45Z"
+    },
+    {
+      "mal_id": 32998,
+      "slug": "recommended-91-days-20261202",
+      "kind": "archive",
+      "posted_at": "2026-12-02T12:46:05Z"
+    },
+    {
+      "mal_id": 37521,
+      "slug": "recommended-vinland-saga-20261202",
+      "kind": "archive",
+      "posted_at": "2026-12-02T12:57:02Z"
+    },
+    {
+      "mal_id": 205,
+      "slug": "recommended-samurai-champloo-20261202",
+      "kind": "archive",
+      "posted_at": "2026-12-02T13:05:06Z"
     }
   ],
-  "updated_at": "2026-12-01T19:26:45Z"
+  "updated_at": "2026-12-02T13:05:06Z"
 }
