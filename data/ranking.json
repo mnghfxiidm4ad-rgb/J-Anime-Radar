@@ -2,7 +2,7 @@
   "source": "anilist",
   "source_label": "AniList popularity among currently airing TV/ONA, including 2-cour titles that started last season. Not a Japanese TV ratings chart.",
   "desk_size": 30,
-  "updated_at": "2026-12-02T12:34:14Z",
+  "updated_at": "2026-12-02T14:38:10Z",
   "items": [
     {
       "rank": 1,
@@ -251,7 +251,7 @@
       "title": "The Detective Is Already Dead Season 2",
       "score": 70,
       "mal_id": 52480,
-      "latest": null,
+      "latest": 9,
       "next_episode": 10,
       "next_airing_at": 1796819400,
       "latest_episode_aired": null,
@@ -328,9 +328,9 @@
       "title": "The World's Strongest Witch",
       "score": 71,
       "mal_id": 64084,
-      "latest": 8,
-      "next_episode": 9,
-      "next_airing_at": 1796216400,
+      "latest": 9,
+      "next_episode": 10,
+      "next_airing_at": 1796821200,
       "latest_episode_aired": null,
       "origin": "anilist"
     }
