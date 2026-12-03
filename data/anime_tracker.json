@@ -1,6 +1,6 @@
 {
   "season": "2026-SUMMER",
-  "updated_at": "2026-12-02T15:21:13Z",
+  "updated_at": "2026-12-03T00:19:49Z",
   "anime": {
     "59193": {
       "title": "Mushoku Tensei: Jobless Reincarnation Season 3",
@@ -949,6 +949,11 @@
           "slug": "reincarnated-as-a-sword-season-2-ep9",
           "source": "gemini",
           "generated_at": "2026-11-25T23:16:36Z"
+        },
+        "10": {
+          "slug": "reincarnated-as-a-sword-season-2-ep10",
+          "source": "gemini",
+          "generated_at": "2026-12-03T00:19:37Z"
         }
       }
     },
@@ -1714,6 +1719,11 @@
           "slug": "a-returner-s-magic-should-be-special-season-2-ep8",
           "source": "gemini",
           "generated_at": "2026-11-25T23:14:03Z"
+        },
+        "9": {
+          "slug": "a-returner-s-magic-should-be-special-season-2-ep9",
+          "source": "gemini",
+          "generated_at": "2026-12-03T00:07:09Z"
         }
       }
     },
