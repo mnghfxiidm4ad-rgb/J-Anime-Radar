@@ -2,7 +2,7 @@
   "source": "anilist",
   "source_label": "AniList popularity among currently airing TV/ONA, including 2-cour titles that started last season. Not a Japanese TV ratings chart.",
   "desk_size": 30,
-  "updated_at": "2026-12-03T00:19:49Z",
+  "updated_at": "2026-12-03T17:01:36Z",
   "items": [
     {
       "rank": 1,
@@ -31,9 +31,9 @@
       "title": "The Exiled Heavy Knight Knows How to Game the System",
       "score": 68,
       "mal_id": 59741,
-      "latest": 22,
-      "next_episode": 23,
-      "next_airing_at": 1796311560,
+      "latest": 23,
+      "next_episode": 24,
+      "next_airing_at": 1796916360,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
@@ -119,9 +119,9 @@
       "title": "The Ramparts of Ice Season 2",
       "score": 82,
       "mal_id": 64534,
-      "latest": 9,
-      "next_episode": 10,
-      "next_airing_at": 1796309760,
+      "latest": 10,
+      "next_episode": 11,
+      "next_airing_at": 1796914560,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
@@ -227,7 +227,7 @@
     {
       "rank": 21,
       "title": "Aoashi Season 2",
-      "score": 81,
+      "score": 82,
       "mal_id": 61603,
       "latest": 9,
       "next_episode": 10,
@@ -314,23 +314,23 @@
     },
     {
       "rank": 29,
-      "title": "The Iceblade Sorcerer Shall Rule the World II",
-      "score": 66,
-      "mal_id": 64254,
-      "latest": 8,
-      "next_episode": 9,
-      "next_airing_at": 1796315280,
-      "latest_episode_aired": null,
-      "origin": "anilist"
-    },
-    {
-      "rank": 30,
       "title": "The World's Strongest Witch",
       "score": 71,
       "mal_id": 64084,
       "latest": 9,
       "next_episode": 10,
       "next_airing_at": 1796821200,
+      "latest_episode_aired": null,
+      "origin": "anilist"
+    },
+    {
+      "rank": 30,
+      "title": "The Iceblade Sorcerer Shall Rule the World II",
+      "score": 66,
+      "mal_id": 64254,
+      "latest": null,
+      "next_episode": 10,
+      "next_airing_at": 1796920080,
       "latest_episode_aired": null,
       "origin": "anilist"
     }

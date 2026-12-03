@@ -1,6 +1,6 @@
 {
   "season": "2026-SUMMER",
-  "updated_at": "2026-12-03T00:19:49Z",
+  "updated_at": "2026-12-03T17:01:36Z",
   "anime": {
     "59193": {
       "title": "Mushoku Tensei: Jobless Reincarnation Season 3",
@@ -269,6 +269,11 @@
           "slug": "the-exiled-heavy-knight-knows-how-to-game-the-system-ep22",
           "source": "gemini",
           "generated_at": "2026-11-26T23:12:28Z"
+        },
+        "23": {
+          "slug": "the-exiled-heavy-knight-knows-how-to-game-the-system-ep23",
+          "source": "gemini",
+          "generated_at": "2026-12-03T16:53:59Z"
         }
       }
     },
@@ -1114,6 +1119,11 @@
           "slug": "the-ramparts-of-ice-season-2-ep9",
           "source": "gemini",
           "generated_at": "2026-11-26T23:16:45Z"
+        },
+        "10": {
+          "slug": "the-ramparts-of-ice-season-2-ep10",
+          "source": "gemini",
+          "generated_at": "2026-12-03T17:01:24Z"
         }
       }
     },
