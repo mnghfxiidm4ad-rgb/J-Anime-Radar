@@ -2,16 +2,16 @@
   "source": "anilist",
   "source_label": "AniList popularity among currently airing TV/ONA, including 2-cour titles that started last season. Not a Japanese TV ratings chart.",
   "desk_size": 30,
-  "updated_at": "2026-12-04T02:57:47Z",
+  "updated_at": "2026-12-04T22:12:11Z",
   "items": [
     {
       "rank": 1,
       "title": "The Apothecary Diaries Season 3",
       "score": 85,
       "mal_id": 61987,
-      "latest": 9,
-      "next_episode": 10,
-      "next_airing_at": 1796392800,
+      "latest": 10,
+      "next_episode": 11,
+      "next_airing_at": 1796997600,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
@@ -53,9 +53,9 @@
       "title": "Firefly Wedding",
       "score": 76,
       "mal_id": 63293,
-      "latest": 8,
-      "next_episode": 9,
-      "next_airing_at": 1796394600,
+      "latest": 9,
+      "next_episode": 10,
+      "next_airing_at": 1796999400,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
@@ -72,23 +72,23 @@
     },
     {
       "rank": 7,
-      "title": "Reincarnated as a Sword Season 2",
-      "score": 75,
-      "mal_id": 53913,
-      "latest": 10,
-      "next_episode": 11,
-      "next_airing_at": 1796830200,
-      "latest_episode_aired": null,
-      "origin": "anilist"
-    },
-    {
-      "rank": 8,
       "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
       "score": 74,
       "mal_id": 63431,
       "latest": 9,
       "next_episode": 10,
       "next_airing_at": 1796742000,
+      "latest_episode_aired": null,
+      "origin": "anilist"
+    },
+    {
+      "rank": 8,
+      "title": "Reincarnated as a Sword Season 2",
+      "score": 75,
+      "mal_id": 53913,
+      "latest": 10,
+      "next_episode": 11,
+      "next_airing_at": 1796830200,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
@@ -105,19 +105,8 @@
     },
     {
       "rank": 10,
-      "title": "STEEL BALL RUN JoJo's Bizarre Adventure 2nd - 3rd STAGE",
-      "score": 86,
-      "mal_id": 61469,
-      "latest": 10,
-      "next_episode": 11,
-      "next_airing_at": 1796371200,
-      "latest_episode_aired": null,
-      "origin": "anilist"
-    },
-    {
-      "rank": 11,
       "title": "The Ramparts of Ice Season 2",
-      "score": 82,
+      "score": 83,
       "mal_id": 64534,
       "latest": 10,
       "next_episode": 11,
@@ -126,18 +115,18 @@
       "origin": "anilist"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "title": "Tokyo Revengers: War of the Three Titans Arc",
       "score": 78,
       "mal_id": 59088,
-      "latest": 9,
-      "next_episode": 10,
-      "next_airing_at": 1796401380,
+      "latest": 10,
+      "next_episode": 11,
+      "next_airing_at": 1797006180,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "title": "A Returner's Magic Should be Special Season 2",
       "score": 70,
       "mal_id": 57612,
@@ -148,7 +137,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
       "score": 75,
       "mal_id": 63409,
@@ -159,7 +148,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "title": "Nia Liston: The Merciless Maiden",
       "score": 74,
       "mal_id": 63382,
@@ -170,7 +159,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 16,
+      "rank": 15,
       "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
       "score": 69,
       "mal_id": 60948,
@@ -181,7 +170,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 17,
+      "rank": 16,
       "title": "Dragon Ball Super: Beerus",
       "score": 80,
       "mal_id": 63367,
@@ -192,7 +181,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "title": "I'm Dating a Dark Summoner",
       "score": 66,
       "mal_id": 63509,
@@ -203,7 +192,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 19,
+      "rank": 18,
       "title": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
       "score": 69,
       "mal_id": 60601,
@@ -214,7 +203,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 20,
+      "rank": 19,
       "title": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!",
       "score": 62,
       "mal_id": 62922,
@@ -225,7 +214,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 21,
+      "rank": 20,
       "title": "Aoashi Season 2",
       "score": 82,
       "mal_id": 61603,
@@ -236,7 +225,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 22,
+      "rank": 21,
       "title": "Magical Explorer",
       "score": 68,
       "mal_id": 56733,
@@ -247,7 +236,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 23,
+      "rank": 22,
       "title": "The Detective Is Already Dead Season 2",
       "score": 70,
       "mal_id": 52480,
@@ -258,7 +247,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 24,
+      "rank": 23,
       "title": "Full Clearing Another World under a Goddess with Zero Believers",
       "score": 65,
       "mal_id": 63292,
@@ -269,7 +258,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 25,
+      "rank": 24,
       "title": "A Wild Last Boss Appeared! Season 2",
       "score": 74,
       "mal_id": 63140,
@@ -280,7 +269,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 26,
+      "rank": 25,
       "title": "The Cold Sato-san is Only Sweet to Me",
       "score": 66,
       "mal_id": 63754,
@@ -291,7 +280,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 27,
+      "rank": 26,
       "title": "So What's Wrong with Getting Reborn as a Goblin?",
       "score": 64,
       "mal_id": 63712,
@@ -302,7 +291,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 28,
+      "rank": 27,
       "title": "PSYREN",
       "score": 69,
       "mal_id": 63098,
@@ -313,9 +302,9 @@
       "origin": "anilist"
     },
     {
-      "rank": 29,
+      "rank": 28,
       "title": "The World's Strongest Witch",
-      "score": 71,
+      "score": 70,
       "mal_id": 64084,
       "latest": 9,
       "next_episode": 10,
@@ -324,13 +313,24 @@
       "origin": "anilist"
     },
     {
-      "rank": 30,
+      "rank": 29,
       "title": "The Iceblade Sorcerer Shall Rule the World II",
       "score": 66,
       "mal_id": 64254,
       "latest": 9,
       "next_episode": 10,
       "next_airing_at": 1796920080,
+      "latest_episode_aired": null,
+      "origin": "anilist"
+    },
+    {
+      "rank": 30,
+      "title": "TOUGEN ANKI: Nikko Kegon Falls Arc",
+      "score": 73,
+      "mal_id": 63181,
+      "latest": 10,
+      "next_episode": 11,
+      "next_airing_at": 1796999400,
       "latest_episode_aired": null,
       "origin": "anilist"
     }

@@ -1,6 +1,6 @@
 {
   "season": "2026-SUMMER",
-  "updated_at": "2026-12-04T02:57:47Z",
+  "updated_at": "2026-12-04T22:12:11Z",
   "anime": {
     "59193": {
       "title": "Mushoku Tensei: Jobless Reincarnation Season 3",
@@ -1174,6 +1174,11 @@
           "slug": "the-apothecary-diaries-season-3-ep9",
           "source": "gemini",
           "generated_at": "2026-11-27T22:54:12Z"
+        },
+        "10": {
+          "slug": "the-apothecary-diaries-season-3-ep10",
+          "source": "gemini",
+          "generated_at": "2026-12-04T22:11:59Z"
         }
       }
     },
@@ -1224,6 +1229,11 @@
           "slug": "tokyo-revengers-war-of-the-three-titans-arc-ep9",
           "source": "gemini",
           "generated_at": "2026-11-27T22:50:56Z"
+        },
+        "10": {
+          "slug": "tokyo-revengers-war-of-the-three-titans-arc-ep10",
+          "source": "gemini",
+          "generated_at": "2026-12-04T22:06:53Z"
         }
       }
     },
@@ -1464,6 +1474,11 @@
           "slug": "firefly-wedding-ep8",
           "source": "gemini",
           "generated_at": "2026-11-27T22:53:34Z"
+        },
+        "9": {
+          "slug": "firefly-wedding-ep9",
+          "source": "gemini",
+          "generated_at": "2026-12-04T22:09:17Z"
         }
       }
     },
