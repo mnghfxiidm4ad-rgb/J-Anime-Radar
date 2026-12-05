@@ -2,7 +2,7 @@
   "source": "anilist",
   "source_label": "AniList popularity among currently airing TV/ONA, including 2-cour titles that started last season. Not a Japanese TV ratings chart.",
   "desk_size": 30,
-  "updated_at": "2026-12-05T01:26:50Z",
+  "updated_at": "2026-12-05T10:23:24Z",
   "items": [
     {
       "rank": 1,
@@ -28,23 +28,23 @@
     },
     {
       "rank": 3,
-      "title": "The Exiled Heavy Knight Knows How to Game the System",
-      "score": 68,
-      "mal_id": 59741,
-      "latest": 23,
-      "next_episode": 24,
-      "next_airing_at": 1796916360,
-      "latest_episode_aired": null,
-      "origin": "anilist"
-    },
-    {
-      "rank": 4,
       "title": "Overgeared",
       "score": 78,
       "mal_id": 64340,
       "latest": 10,
       "next_episode": 11,
       "next_airing_at": 1796567400,
+      "latest_episode_aired": null,
+      "origin": "anilist"
+    },
+    {
+      "rank": 4,
+      "title": "The Exiled Heavy Knight Knows How to Game the System",
+      "score": 68,
+      "mal_id": 59741,
+      "latest": 23,
+      "next_episode": 24,
+      "next_airing_at": 1796916360,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
@@ -128,7 +128,7 @@
     {
       "rank": 12,
       "title": "A Returner's Magic Should be Special Season 2",
-      "score": 70,
+      "score": 69,
       "mal_id": 57612,
       "latest": 9,
       "next_episode": 10,
@@ -194,7 +194,7 @@
     {
       "rank": 18,
       "title": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
-      "score": 69,
+      "score": 68,
       "mal_id": 60601,
       "latest": 10,
       "next_episode": 11,
@@ -227,7 +227,7 @@
     {
       "rank": 21,
       "title": "Magical Explorer",
-      "score": 68,
+      "score": 69,
       "mal_id": 56733,
       "latest": 10,
       "next_episode": 11,
