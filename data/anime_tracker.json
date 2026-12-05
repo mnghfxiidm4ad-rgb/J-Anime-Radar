@@ -1,6 +1,6 @@
 {
   "season": "2026-SUMMER",
-  "updated_at": "2026-12-05T10:23:24Z",
+  "updated_at": "2026-12-05T22:04:15Z",
   "anime": {
     "59193": {
       "title": "Mushoku Tensei: Jobless Reincarnation Season 3",
@@ -1339,6 +1339,11 @@
           "slug": "black-clover-season-2-ep9",
           "source": "gemini",
           "generated_at": "2026-11-28T21:51:08Z"
+        },
+        "10": {
+          "slug": "black-clover-season-2-ep10",
+          "source": "gemini",
+          "generated_at": "2026-12-05T22:04:03Z"
         }
       }
     },
@@ -1429,6 +1434,11 @@
           "slug": "even-the-student-council-has-its-holes-ep8",
           "source": "gemini",
           "generated_at": "2026-11-21T20:40:56Z"
+        },
+        "9": {
+          "slug": "even-the-student-council-has-its-holes-ep9",
+          "source": "gemini",
+          "generated_at": "2026-12-05T22:02:23Z"
         }
       }
     },
@@ -1909,6 +1919,11 @@
           "slug": "magic-repo-man-dumped-by-my-party-i-ll-cash-in-with-a-cute-support-fairy-to-beco-ep9",
           "source": "gemini",
           "generated_at": "2026-11-30T11:24:27Z"
+        },
+        "10": {
+          "slug": "magic-repo-man-dumped-by-my-party-i-ll-cash-in-with-a-cute-support-fairy-to-beco-ep10",
+          "source": "gemini",
+          "generated_at": "2026-12-05T21:58:41Z"
         }
       }
     }
