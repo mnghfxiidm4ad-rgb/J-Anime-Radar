@@ -2,7 +2,7 @@
   "source": "anilist",
   "source_label": "AniList popularity among currently airing TV/ONA, including 2-cour titles that started last season. Not a Japanese TV ratings chart.",
   "desk_size": 30,
-  "updated_at": "2026-12-06T00:39:08Z",
+  "updated_at": "2026-12-06T10:08:46Z",
   "items": [
     {
       "rank": 1,
@@ -73,7 +73,7 @@
     {
       "rank": 7,
       "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-      "score": 74,
+      "score": 73,
       "mal_id": 63431,
       "latest": 9,
       "next_episode": 10,
@@ -97,9 +97,9 @@
       "title": "Blue Box Season 2",
       "score": 82,
       "mal_id": 61323,
-      "latest": 8,
-      "next_episode": 9,
-      "next_airing_at": 1796542200,
+      "latest": 9,
+      "next_episode": 10,
+      "next_airing_at": 1797147000,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
@@ -139,7 +139,7 @@
     {
       "rank": 13,
       "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
-      "score": 75,
+      "score": 76,
       "mal_id": 63409,
       "latest": 9,
       "next_episode": 10,
@@ -215,23 +215,23 @@
     },
     {
       "rank": 20,
-      "title": "Aoashi Season 2",
-      "score": 82,
-      "mal_id": 61603,
-      "latest": 9,
-      "next_episode": 10,
-      "next_airing_at": 1796544000,
-      "latest_episode_aired": null,
-      "origin": "anilist"
-    },
-    {
-      "rank": 21,
       "title": "Magical Explorer",
       "score": 69,
       "mal_id": 56733,
       "latest": 11,
       "next_episode": 12,
       "next_airing_at": 1797087600,
+      "latest_episode_aired": null,
+      "origin": "anilist"
+    },
+    {
+      "rank": 21,
+      "title": "Aoashi Season 2",
+      "score": 82,
+      "mal_id": 61603,
+      "latest": 10,
+      "next_episode": 11,
+      "next_airing_at": 1797148800,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
@@ -292,17 +292,6 @@
     },
     {
       "rank": 27,
-      "title": "PSYREN",
-      "score": 69,
-      "mal_id": 63098,
-      "latest": 6,
-      "next_episode": 7,
-      "next_airing_at": 1796652000,
-      "latest_episode_aired": null,
-      "origin": "anilist"
-    },
-    {
-      "rank": 28,
       "title": "The World's Strongest Witch",
       "score": 70,
       "mal_id": 64084,
@@ -313,9 +302,20 @@
       "origin": "anilist"
     },
     {
+      "rank": 28,
+      "title": "PSYREN",
+      "score": 69,
+      "mal_id": 63098,
+      "latest": 6,
+      "next_episode": 7,
+      "next_airing_at": 1796652000,
+      "latest_episode_aired": null,
+      "origin": "anilist"
+    },
+    {
       "rank": 29,
       "title": "The Iceblade Sorcerer Shall Rule the World II",
-      "score": 66,
+      "score": 65,
       "mal_id": 64254,
       "latest": 9,
       "next_episode": 10,
