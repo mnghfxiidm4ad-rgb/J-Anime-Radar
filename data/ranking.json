@@ -2,7 +2,7 @@
   "source": "anilist",
   "source_label": "AniList popularity among currently airing TV/ONA, including 2-cour titles that started last season. Not a Japanese TV ratings chart.",
   "desk_size": 30,
-  "updated_at": "2026-12-07T00:44:27Z",
+  "updated_at": "2026-12-07T11:11:44Z",
   "items": [
     {
       "rank": 1,
@@ -95,7 +95,7 @@
     {
       "rank": 9,
       "title": "Blue Box Season 2",
-      "score": 82,
+      "score": 83,
       "mal_id": 61323,
       "latest": 9,
       "next_episode": 10,
@@ -171,23 +171,23 @@
     },
     {
       "rank": 16,
-      "title": "Dragon Ball Super: Beerus",
-      "score": 80,
-      "mal_id": 63367,
-      "latest": 9,
-      "next_episode": 10,
-      "next_airing_at": 1797171300,
-      "latest_episode_aired": null,
-      "origin": "anilist"
-    },
-    {
-      "rank": 17,
       "title": "I'm Dating a Dark Summoner",
       "score": 66,
       "mal_id": 63509,
       "latest": 10,
       "next_episode": 11,
       "next_airing_at": 1797178800,
+      "latest_episode_aired": null,
+      "origin": "anilist"
+    },
+    {
+      "rank": 17,
+      "title": "Dragon Ball Super: Beerus",
+      "score": 80,
+      "mal_id": 63367,
+      "latest": 9,
+      "next_episode": 10,
+      "next_airing_at": 1797171300,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
@@ -237,23 +237,23 @@
     },
     {
       "rank": 22,
-      "title": "The Detective Is Already Dead Season 2",
-      "score": 70,
-      "mal_id": 52480,
-      "latest": 9,
-      "next_episode": 10,
-      "next_airing_at": 1796819400,
-      "latest_episode_aired": null,
-      "origin": "anilist"
-    },
-    {
-      "rank": 23,
       "title": "Full Clearing Another World under a Goddess with Zero Believers",
       "score": 65,
       "mal_id": 63292,
       "latest": 9,
       "next_episode": 10,
       "next_airing_at": 1797172200,
+      "latest_episode_aired": null,
+      "origin": "anilist"
+    },
+    {
+      "rank": 23,
+      "title": "The Detective Is Already Dead Season 2",
+      "score": 70,
+      "mal_id": 52480,
+      "latest": 9,
+      "next_episode": 10,
+      "next_airing_at": 1796819400,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
