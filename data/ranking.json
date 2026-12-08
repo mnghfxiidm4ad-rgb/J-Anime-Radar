@@ -2,7 +2,7 @@
   "source": "anilist",
   "source_label": "AniList popularity among currently airing TV/ONA, including 2-cour titles that started last season. Not a Japanese TV ratings chart.",
   "desk_size": 30,
-  "updated_at": "2026-12-07T11:11:44Z",
+  "updated_at": "2026-12-08T03:49:25Z",
   "items": [
     {
       "rank": 1,
@@ -141,9 +141,9 @@
       "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
       "score": 76,
       "mal_id": 63409,
-      "latest": 9,
-      "next_episode": 10,
-      "next_airing_at": 1796646600,
+      "latest": 10,
+      "next_episode": 11,
+      "next_airing_at": 1797251400,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
@@ -284,9 +284,9 @@
       "title": "So What's Wrong with Getting Reborn as a Goblin?",
       "score": 64,
       "mal_id": 63712,
-      "latest": 9,
-      "next_episode": 10,
-      "next_airing_at": 1796648400,
+      "latest": 10,
+      "next_episode": 11,
+      "next_airing_at": 1797253200,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
@@ -306,9 +306,9 @@
       "title": "PSYREN",
       "score": 69,
       "mal_id": 63098,
-      "latest": 6,
-      "next_episode": 7,
-      "next_airing_at": 1796652000,
+      "latest": 7,
+      "next_episode": 8,
+      "next_airing_at": 1797256800,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
