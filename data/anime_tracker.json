@@ -1,6 +1,6 @@
 {
   "season": "2026-SUMMER",
-  "updated_at": "2026-12-08T06:17:49Z",
+  "updated_at": "2026-12-08T13:03:49Z",
   "anime": {
     "59193": {
       "title": "Mushoku Tensei: Jobless Reincarnation Season 3",
@@ -1944,6 +1944,11 @@
           "slug": "nia-liston-the-merciless-maiden-ep9",
           "source": "editorial-seed",
           "generated_at": "2026-12-01T19:15:34Z"
+        },
+        "10": {
+          "slug": "nia-liston-the-merciless-maiden-ep10",
+          "source": "gemini",
+          "generated_at": "2026-12-08T13:03:37Z"
         }
       }
     },

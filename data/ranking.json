@@ -2,7 +2,7 @@
   "source": "anilist",
   "source_label": "AniList popularity among currently airing TV/ONA, including 2-cour titles that started last season. Not a Japanese TV ratings chart.",
   "desk_size": 30,
-  "updated_at": "2026-12-08T06:17:49Z",
+  "updated_at": "2026-12-08T13:03:49Z",
   "items": [
     {
       "rank": 1,
@@ -29,7 +29,7 @@
     {
       "rank": 3,
       "title": "Overgeared",
-      "score": 78,
+      "score": 79,
       "mal_id": 64340,
       "latest": 11,
       "next_episode": 12,
@@ -152,9 +152,9 @@
       "title": "Nia Liston: The Merciless Maiden",
       "score": 74,
       "mal_id": 63382,
-      "latest": 9,
-      "next_episode": 10,
-      "next_airing_at": 1796732700,
+      "latest": 10,
+      "next_episode": 11,
+      "next_airing_at": 1797337500,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
@@ -270,17 +270,6 @@
     },
     {
       "rank": 25,
-      "title": "The Cold Sato-san is Only Sweet to Me",
-      "score": 66,
-      "mal_id": 63754,
-      "latest": 9,
-      "next_episode": 10,
-      "next_airing_at": 1796734800,
-      "latest_episode_aired": null,
-      "origin": "anilist"
-    },
-    {
-      "rank": 26,
       "title": "So What's Wrong with Getting Reborn as a Goblin?",
       "score": 64,
       "mal_id": 63712,
@@ -291,24 +280,35 @@
       "origin": "anilist"
     },
     {
-      "rank": 27,
-      "title": "The World's Strongest Witch",
-      "score": 70,
-      "mal_id": 64084,
+      "rank": 26,
+      "title": "The Cold Sato-san is Only Sweet to Me",
+      "score": 66,
+      "mal_id": 63754,
       "latest": 9,
       "next_episode": 10,
-      "next_airing_at": 1796821200,
+      "next_airing_at": 1796734800,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
     {
-      "rank": 28,
+      "rank": 27,
       "title": "PSYREN",
       "score": 69,
       "mal_id": 63098,
       "latest": 7,
       "next_episode": 8,
       "next_airing_at": 1797256800,
+      "latest_episode_aired": null,
+      "origin": "anilist"
+    },
+    {
+      "rank": 28,
+      "title": "The World's Strongest Witch",
+      "score": 70,
+      "mal_id": 64084,
+      "latest": 9,
+      "next_episode": 10,
+      "next_airing_at": 1796821200,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
