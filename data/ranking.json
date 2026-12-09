@@ -2,7 +2,7 @@
   "source": "anilist",
   "source_label": "AniList popularity among currently airing TV/ONA, including 2-cour titles that started last season. Not a Japanese TV ratings chart.",
   "desk_size": 30,
-  "updated_at": "2026-12-08T13:03:49Z",
+  "updated_at": "2026-12-09T00:54:29Z",
   "items": [
     {
       "rank": 1,
@@ -75,9 +75,9 @@
       "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
       "score": 73,
       "mal_id": 63431,
-      "latest": 9,
-      "next_episode": 10,
-      "next_airing_at": 1796742000,
+      "latest": 10,
+      "next_episode": 11,
+      "next_airing_at": 1797346800,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
@@ -284,9 +284,9 @@
       "title": "The Cold Sato-san is Only Sweet to Me",
       "score": 66,
       "mal_id": 63754,
-      "latest": 9,
-      "next_episode": 10,
-      "next_airing_at": 1796734800,
+      "latest": 10,
+      "next_episode": 11,
+      "next_airing_at": 1797339600,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
