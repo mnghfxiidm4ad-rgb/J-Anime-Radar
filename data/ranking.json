@@ -2,7 +2,7 @@
   "source": "anilist",
   "source_label": "AniList popularity among currently airing TV/ONA, including 2-cour titles that started last season. Not a Japanese TV ratings chart.",
   "desk_size": 30,
-  "updated_at": "2026-12-09T03:57:01Z",
+  "updated_at": "2026-12-09T14:29:31Z",
   "items": [
     {
       "rank": 1,
@@ -127,23 +127,23 @@
     },
     {
       "rank": 12,
-      "title": "A Returner's Magic Should be Special Season 2",
-      "score": 69,
-      "mal_id": 57612,
-      "latest": 9,
-      "next_episode": 10,
-      "next_airing_at": 1796831100,
-      "latest_episode_aired": null,
-      "origin": "anilist"
-    },
-    {
-      "rank": 13,
       "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
       "score": 76,
       "mal_id": 63409,
       "latest": 10,
       "next_episode": 11,
       "next_airing_at": 1797251400,
+      "latest_episode_aired": null,
+      "origin": "anilist"
+    },
+    {
+      "rank": 13,
+      "title": "A Returner's Magic Should be Special Season 2",
+      "score": 69,
+      "mal_id": 57612,
+      "latest": 9,
+      "next_episode": 10,
+      "next_airing_at": 1796831100,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
@@ -161,7 +161,7 @@
     {
       "rank": 15,
       "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
-      "score": 69,
+      "score": 68,
       "mal_id": 60948,
       "latest": 10,
       "next_episode": 11,
@@ -251,9 +251,9 @@
       "title": "The Detective Is Already Dead Season 2",
       "score": 70,
       "mal_id": 52480,
-      "latest": 9,
-      "next_episode": 10,
-      "next_airing_at": 1796819400,
+      "latest": 10,
+      "next_episode": 11,
+      "next_airing_at": 1797424200,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
@@ -270,23 +270,23 @@
     },
     {
       "rank": 25,
-      "title": "So What's Wrong with Getting Reborn as a Goblin?",
-      "score": 64,
-      "mal_id": 63712,
-      "latest": 10,
-      "next_episode": 11,
-      "next_airing_at": 1797253200,
-      "latest_episode_aired": null,
-      "origin": "anilist"
-    },
-    {
-      "rank": 26,
       "title": "The Cold Sato-san is Only Sweet to Me",
       "score": 66,
       "mal_id": 63754,
       "latest": 10,
       "next_episode": 11,
       "next_airing_at": 1797339600,
+      "latest_episode_aired": null,
+      "origin": "anilist"
+    },
+    {
+      "rank": 26,
+      "title": "So What's Wrong with Getting Reborn as a Goblin?",
+      "score": 64,
+      "mal_id": 63712,
+      "latest": 10,
+      "next_episode": 11,
+      "next_airing_at": 1797253200,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
@@ -306,9 +306,9 @@
       "title": "The World's Strongest Witch",
       "score": 70,
       "mal_id": 64084,
-      "latest": 9,
-      "next_episode": 10,
-      "next_airing_at": 1796821200,
+      "latest": 10,
+      "next_episode": 11,
+      "next_airing_at": 1797426000,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
