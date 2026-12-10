@@ -2,7 +2,7 @@
   "source": "anilist",
   "source_label": "AniList popularity among currently airing TV/ONA, including 2-cour titles that started last season. Not a Japanese TV ratings chart.",
   "desk_size": 30,
-  "updated_at": "2026-12-09T14:29:31Z",
+  "updated_at": "2026-12-10T05:14:09Z",
   "items": [
     {
       "rank": 1,
@@ -86,9 +86,9 @@
       "title": "Reincarnated as a Sword Season 2",
       "score": 75,
       "mal_id": 53913,
-      "latest": 10,
-      "next_episode": 11,
-      "next_airing_at": 1796830200,
+      "latest": 11,
+      "next_episode": 12,
+      "next_airing_at": 1797435000,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
@@ -141,9 +141,9 @@
       "title": "A Returner's Magic Should be Special Season 2",
       "score": 69,
       "mal_id": 57612,
-      "latest": 9,
-      "next_episode": 10,
-      "next_airing_at": 1796831100,
+      "latest": 10,
+      "next_episode": 11,
+      "next_airing_at": 1797435900,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
