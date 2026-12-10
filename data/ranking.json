@@ -2,7 +2,7 @@
   "source": "anilist",
   "source_label": "AniList popularity among currently airing TV/ONA, including 2-cour titles that started last season. Not a Japanese TV ratings chart.",
   "desk_size": 30,
-  "updated_at": "2026-12-10T07:57:55Z",
+  "updated_at": "2026-12-10T16:48:57Z",
   "items": [
     {
       "rank": 1,
@@ -42,9 +42,9 @@
       "title": "The Exiled Heavy Knight Knows How to Game the System",
       "score": 68,
       "mal_id": 59741,
-      "latest": 23,
-      "next_episode": 24,
-      "next_airing_at": 1796916360,
+      "latest": 24,
+      "next_episode": 25,
+      "next_airing_at": 1797521160,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
@@ -108,9 +108,9 @@
       "title": "The Ramparts of Ice Season 2",
       "score": 83,
       "mal_id": 64534,
-      "latest": 10,
-      "next_episode": 11,
-      "next_airing_at": 1796914560,
+      "latest": 11,
+      "next_episode": 12,
+      "next_airing_at": 1797519360,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
@@ -249,7 +249,7 @@
     {
       "rank": 23,
       "title": "The Detective Is Already Dead Season 2",
-      "score": 70,
+      "score": 69,
       "mal_id": 52480,
       "latest": 10,
       "next_episode": 11,
@@ -292,17 +292,6 @@
     },
     {
       "rank": 27,
-      "title": "PSYREN",
-      "score": 69,
-      "mal_id": 63098,
-      "latest": 7,
-      "next_episode": 8,
-      "next_airing_at": 1797256800,
-      "latest_episode_aired": null,
-      "origin": "anilist"
-    },
-    {
-      "rank": 28,
       "title": "The World's Strongest Witch",
       "score": 70,
       "mal_id": 64084,
@@ -313,13 +302,24 @@
       "origin": "anilist"
     },
     {
+      "rank": 28,
+      "title": "PSYREN",
+      "score": 69,
+      "mal_id": 63098,
+      "latest": 7,
+      "next_episode": 8,
+      "next_airing_at": 1797256800,
+      "latest_episode_aired": null,
+      "origin": "anilist"
+    },
+    {
       "rank": 29,
       "title": "The Iceblade Sorcerer Shall Rule the World II",
       "score": 65,
       "mal_id": 64254,
-      "latest": 9,
-      "next_episode": 10,
-      "next_airing_at": 1796920080,
+      "latest": null,
+      "next_episode": 11,
+      "next_airing_at": 1797524880,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
