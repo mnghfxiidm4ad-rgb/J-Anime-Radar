@@ -2,7 +2,7 @@
   "source": "anilist",
   "source_label": "AniList popularity among currently airing TV/ONA, including 2-cour titles that started last season. Not a Japanese TV ratings chart.",
   "desk_size": 30,
-  "updated_at": "2026-12-11T08:40:23Z",
+  "updated_at": "2026-12-11T09:29:12Z",
   "items": [
     {
       "rank": 1,
@@ -293,7 +293,7 @@
     {
       "rank": 27,
       "title": "The World's Strongest Witch",
-      "score": 70,
+      "score": 71,
       "mal_id": 64084,
       "latest": 10,
       "next_episode": 11,
