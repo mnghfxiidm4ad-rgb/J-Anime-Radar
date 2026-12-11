@@ -2,7 +2,7 @@
   "source": "anilist",
   "source_label": "AniList popularity among currently airing TV/ONA, including 2-cour titles that started last season. Not a Japanese TV ratings chart.",
   "desk_size": 30,
-  "updated_at": "2026-12-10T16:48:57Z",
+  "updated_at": "2026-12-11T07:13:00Z",
   "items": [
     {
       "rank": 1,
@@ -317,7 +317,7 @@
       "title": "The Iceblade Sorcerer Shall Rule the World II",
       "score": 65,
       "mal_id": 64254,
-      "latest": null,
+      "latest": 10,
       "next_episode": 11,
       "next_airing_at": 1797524880,
       "latest_episode_aired": null,
