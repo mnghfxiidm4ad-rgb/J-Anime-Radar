@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "mal_id": 63140,
-      "slug": "recommended-a-wild-last-boss-appeared-season-2",
-      "kind": "offrank",
-      "posted_at": "2026-11-12T09:38:37Z"
-    },
-    {
       "mal_id": 52480,
       "slug": "recommended-the-detective-is-already-dead-season-2",
       "kind": "offrank",
@@ -341,7 +335,13 @@
       "slug": "recommended-tougen-anki-nikko-kegon-falls-arc-20261205",
       "kind": "offrank",
       "posted_at": "2026-12-05T10:25:18Z"
+    },
+    {
+      "mal_id": 63140,
+      "slug": "recommended-a-wild-last-boss-appeared-season-2-20261212",
+      "kind": "offrank",
+      "posted_at": "2026-12-12T09:59:21Z"
     }
   ],
-  "updated_at": "2026-12-05T10:25:18Z"
+  "updated_at": "2026-12-12T09:59:21Z"
 }

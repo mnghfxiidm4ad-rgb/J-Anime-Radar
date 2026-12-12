@@ -2,7 +2,7 @@
   "source": "anilist",
   "source_label": "AniList popularity among currently airing TV/ONA, including 2-cour titles that started last season. Not a Japanese TV ratings chart.",
   "desk_size": 30,
-  "updated_at": "2026-12-12T08:56:58Z",
+  "updated_at": "2026-12-12T09:58:21Z",
   "items": [
     {
       "rank": 1,
@@ -106,7 +106,7 @@
     {
       "rank": 10,
       "title": "The Ramparts of Ice Season 2",
-      "score": 83,
+      "score": 84,
       "mal_id": 64534,
       "latest": 11,
       "next_episode": 12,
@@ -281,23 +281,23 @@
     },
     {
       "rank": 26,
-      "title": "So What's Wrong with Getting Reborn as a Goblin?",
-      "score": 64,
-      "mal_id": 63712,
-      "latest": 10,
-      "next_episode": 11,
-      "next_airing_at": 1797253200,
-      "latest_episode_aired": null,
-      "origin": "anilist"
-    },
-    {
-      "rank": 27,
       "title": "The World's Strongest Witch",
       "score": 71,
       "mal_id": 64084,
       "latest": 10,
       "next_episode": 11,
       "next_airing_at": 1797426000,
+      "latest_episode_aired": null,
+      "origin": "anilist"
+    },
+    {
+      "rank": 27,
+      "title": "So What's Wrong with Getting Reborn as a Goblin?",
+      "score": 64,
+      "mal_id": 63712,
+      "latest": 10,
+      "next_episode": 11,
+      "next_airing_at": 1797253200,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
