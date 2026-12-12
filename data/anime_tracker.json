@@ -1,6 +1,6 @@
 {
   "season": "2026-SUMMER",
-  "updated_at": "2026-12-12T09:58:21Z",
+  "updated_at": "2026-12-12T16:49:42Z",
   "anime": {
     "59193": {
       "title": "Mushoku Tensei: Jobless Reincarnation Season 3",
@@ -1379,6 +1379,11 @@
           "slug": "black-clover-season-2-ep10",
           "source": "gemini",
           "generated_at": "2026-12-05T22:04:03Z"
+        },
+        "11": {
+          "slug": "black-clover-season-2-ep11",
+          "source": "gemini",
+          "generated_at": "2026-12-12T16:49:30Z"
         }
       }
     },
@@ -1479,6 +1484,11 @@
           "slug": "even-the-student-council-has-its-holes-ep9",
           "source": "gemini",
           "generated_at": "2026-12-05T22:02:23Z"
+        },
+        "10": {
+          "slug": "even-the-student-council-has-its-holes-ep10",
+          "source": "gemini",
+          "generated_at": "2026-12-12T16:43:16Z"
         }
       }
     },
@@ -2014,6 +2024,11 @@
           "slug": "magical-explorer-ep11",
           "source": "gemini",
           "generated_at": "2026-12-06T10:08:34Z"
+        },
+        "12": {
+          "slug": "magical-explorer-ep12",
+          "source": "gemini",
+          "generated_at": "2026-12-12T16:48:35Z"
         }
       }
     }
