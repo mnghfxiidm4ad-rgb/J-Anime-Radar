@@ -1,6 +1,6 @@
 {
   "season": "2026-SUMMER",
-  "updated_at": "2026-12-13T07:46:52Z",
+  "updated_at": "2026-12-13T15:51:49Z",
   "anime": {
     "59193": {
       "title": "Mushoku Tensei: Jobless Reincarnation Season 3",
@@ -1434,6 +1434,11 @@
           "slug": "blue-box-season-2-ep9",
           "source": "gemini",
           "generated_at": "2026-12-06T10:06:10Z"
+        },
+        "10": {
+          "slug": "blue-box-season-2-ep10",
+          "source": "gemini",
+          "generated_at": "2026-12-13T15:51:37Z"
         }
       }
     },
@@ -1594,6 +1599,11 @@
           "slug": "aoashi-season-2-ep9",
           "source": "gemini",
           "generated_at": "2026-11-29T10:05:01Z"
+        },
+        "11": {
+          "slug": "aoashi-season-2-ep11",
+          "source": "gemini",
+          "generated_at": "2026-12-13T15:49:37Z"
         }
       }
     },
@@ -1724,6 +1734,11 @@
           "slug": "reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship-ep10",
           "source": "gemini",
           "generated_at": "2026-12-06T22:12:36Z"
+        },
+        "11": {
+          "slug": "reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship-ep11",
+          "source": "gemini",
+          "generated_at": "2026-12-13T15:48:06Z"
         }
       }
     },
@@ -1959,6 +1974,11 @@
           "slug": "dragon-ball-super-beerus-ep9",
           "source": "gemini",
           "generated_at": "2026-12-06T22:09:26Z"
+        },
+        "10": {
+          "slug": "dragon-ball-super-beerus-ep10",
+          "source": "gemini",
+          "generated_at": "2026-12-13T15:47:14Z"
         }
       }
     },
@@ -2034,6 +2054,16 @@
           "slug": "magical-explorer-ep12",
           "source": "gemini",
           "generated_at": "2026-12-12T16:48:35Z"
+        }
+      }
+    },
+    "63292": {
+      "title": "Full Clearing Another World under a Goddess with Zero Believers",
+      "episodes": {
+        "10": {
+          "slug": "full-clearing-another-world-under-a-goddess-with-zero-believers-ep10",
+          "source": "gemini",
+          "generated_at": "2026-12-13T15:45:22Z"
         }
       }
     }
