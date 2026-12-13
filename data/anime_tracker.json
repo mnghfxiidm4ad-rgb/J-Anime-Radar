@@ -1,6 +1,6 @@
 {
   "season": "2026-SUMMER",
-  "updated_at": "2026-12-12T16:49:42Z",
+  "updated_at": "2026-12-13T05:41:59Z",
   "anime": {
     "59193": {
       "title": "Mushoku Tensei: Jobless Reincarnation Season 3",
@@ -2014,6 +2014,11 @@
           "slug": "magic-repo-man-dumped-by-my-party-i-ll-cash-in-with-a-cute-support-fairy-to-beco-ep10",
           "source": "gemini",
           "generated_at": "2026-12-05T21:58:41Z"
+        },
+        "11": {
+          "slug": "magic-repo-man-dumped-by-my-party-i-ll-cash-in-with-a-cute-support-fairy-to-beco-ep11",
+          "source": "gemini",
+          "generated_at": "2026-12-13T05:41:47Z"
         }
       }
     },

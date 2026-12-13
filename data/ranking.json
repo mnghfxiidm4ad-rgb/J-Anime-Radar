@@ -2,7 +2,7 @@
   "source": "anilist",
   "source_label": "AniList popularity among currently airing TV/ONA, including 2-cour titles that started last season. Not a Japanese TV ratings chart.",
   "desk_size": 30,
-  "updated_at": "2026-12-12T16:49:42Z",
+  "updated_at": "2026-12-13T05:41:59Z",
   "items": [
     {
       "rank": 1,
@@ -207,7 +207,7 @@
       "title": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!",
       "score": 62,
       "mal_id": 62922,
-      "latest": null,
+      "latest": 11,
       "next_episode": 12,
       "next_airing_at": 1797697800,
       "latest_episode_aired": null,
