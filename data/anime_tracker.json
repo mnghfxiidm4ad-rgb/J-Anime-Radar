@@ -1,6 +1,6 @@
 {
   "season": "2026-SUMMER",
-  "updated_at": "2026-12-14T08:21:12Z",
+  "updated_at": "2026-12-14T17:05:40Z",
   "anime": {
     "59193": {
       "title": "Mushoku Tensei: Jobless Reincarnation Season 3",
@@ -1799,6 +1799,11 @@
           "slug": "hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion-ep10",
           "source": "gemini",
           "generated_at": "2026-12-08T03:49:13Z"
+        },
+        "11": {
+          "slug": "hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion-ep11",
+          "source": "gemini",
+          "generated_at": "2026-12-14T17:05:28Z"
         }
       }
     },
