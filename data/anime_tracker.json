@@ -1,6 +1,6 @@
 {
   "season": "2026-SUMMER",
-  "updated_at": "2026-12-13T15:51:49Z",
+  "updated_at": "2026-12-14T05:12:54Z",
   "anime": {
     "59193": {
       "title": "Mushoku Tensei: Jobless Reincarnation Season 3",
@@ -1684,6 +1684,11 @@
           "slug": "i-m-dating-a-dark-summoner-ep10",
           "source": "gemini",
           "generated_at": "2026-12-06T22:03:24Z"
+        },
+        "11": {
+          "slug": "i-m-dating-a-dark-summoner-ep11",
+          "source": "gemini",
+          "generated_at": "2026-12-14T05:12:42Z"
         }
       }
     },

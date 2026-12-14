@@ -2,7 +2,7 @@
   "source": "anilist",
   "source_label": "AniList popularity among currently airing TV/ONA, including 2-cour titles that started last season. Not a Japanese TV ratings chart.",
   "desk_size": 30,
-  "updated_at": "2026-12-13T15:51:49Z",
+  "updated_at": "2026-12-14T05:12:54Z",
   "items": [
     {
       "rank": 1,
@@ -163,9 +163,9 @@
       "title": "I'm Dating a Dark Summoner",
       "score": 66,
       "mal_id": 63509,
-      "latest": 10,
-      "next_episode": 11,
-      "next_airing_at": 1797178800,
+      "latest": 11,
+      "next_episode": 12,
+      "next_airing_at": 1797783600,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
