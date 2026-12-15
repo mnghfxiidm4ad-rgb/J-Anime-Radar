@@ -2,7 +2,7 @@
   "source": "anilist",
   "source_label": "AniList popularity among currently airing TV/ONA, including 2-cour titles that started last season. Not a Japanese TV ratings chart.",
   "desk_size": 30,
-  "updated_at": "2026-12-14T17:05:40Z",
+  "updated_at": "2026-12-15T11:35:12Z",
   "items": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
     {
       "rank": 4,
       "title": "Firefly Wedding",
-      "score": 76,
+      "score": 77,
       "mal_id": 63293,
       "latest": 10,
       "next_episode": 11,
@@ -237,12 +237,12 @@
     },
     {
       "rank": 22,
-      "title": "The Cold Sato-san is Only Sweet to Me",
-      "score": 65,
-      "mal_id": 63754,
-      "latest": 10,
-      "next_episode": 11,
-      "next_airing_at": 1797339600,
+      "title": "So What's Wrong with Getting Reborn as a Goblin?",
+      "score": 64,
+      "mal_id": 63712,
+      "latest": 11,
+      "next_episode": 12,
+      "next_airing_at": 1797858000,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
@@ -259,12 +259,12 @@
     },
     {
       "rank": 24,
-      "title": "So What's Wrong with Getting Reborn as a Goblin?",
-      "score": 64,
-      "mal_id": 63712,
-      "latest": 11,
-      "next_episode": 12,
-      "next_airing_at": 1797858000,
+      "title": "The Cold Sato-san is Only Sweet to Me",
+      "score": 65,
+      "mal_id": 63754,
+      "latest": 10,
+      "next_episode": 11,
+      "next_airing_at": 1797339600,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
