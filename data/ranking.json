@@ -2,7 +2,7 @@
   "source": "anilist",
   "source_label": "AniList popularity among currently airing TV/ONA, including 2-cour titles that started last season. Not a Japanese TV ratings chart.",
   "desk_size": 30,
-  "updated_at": "2026-12-15T13:35:11Z",
+  "updated_at": "2026-12-15T14:29:28Z",
   "items": [
     {
       "rank": 1,
@@ -262,7 +262,7 @@
       "title": "The Cold Sato-san is Only Sweet to Me",
       "score": 65,
       "mal_id": 63754,
-      "latest": null,
+      "latest": 11,
       "next_episode": 12,
       "next_airing_at": 1797944400,
       "latest_episode_aired": null,
