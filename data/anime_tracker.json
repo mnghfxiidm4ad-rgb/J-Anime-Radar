@@ -1,6 +1,6 @@
 {
   "season": "2026-SUMMER",
-  "updated_at": "2026-12-18T07:53:43Z",
+  "updated_at": "2026-12-18T19:19:06Z",
   "anime": {
     "59193": {
       "title": "Mushoku Tensei: Jobless Reincarnation Season 3",
@@ -1274,6 +1274,11 @@
           "slug": "tokyo-revengers-war-of-the-three-titans-arc-ep11",
           "source": "gemini",
           "generated_at": "2026-12-11T17:52:06Z"
+        },
+        "12": {
+          "slug": "tokyo-revengers-war-of-the-three-titans-arc-ep12",
+          "source": "gemini",
+          "generated_at": "2026-12-18T19:11:44Z"
         }
       }
     },
@@ -1559,6 +1564,11 @@
           "slug": "firefly-wedding-ep10",
           "source": "gemini",
           "generated_at": "2026-12-11T17:54:12Z"
+        },
+        "11": {
+          "slug": "firefly-wedding-ep11",
+          "source": "gemini",
+          "generated_at": "2026-12-18T19:15:44Z"
         }
       }
     },
@@ -2104,6 +2114,16 @@
           "slug": "full-clearing-another-world-under-a-goddess-with-zero-believers-ep10",
           "source": "gemini",
           "generated_at": "2026-12-13T15:45:22Z"
+        }
+      }
+    },
+    "63712": {
+      "title": "So What's Wrong with Getting Reborn as a Goblin?",
+      "episodes": {
+        "11": {
+          "slug": "so-what-s-wrong-with-getting-reborn-as-a-goblin-ep11",
+          "source": "gemini",
+          "generated_at": "2026-12-18T19:18:54Z"
         }
       }
     }
