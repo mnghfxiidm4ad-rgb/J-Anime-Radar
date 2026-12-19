@@ -2,16 +2,16 @@
   "source": "anilist",
   "source_label": "AniList popularity among currently airing TV/ONA, including 2-cour titles that started last season. Not a Japanese TV ratings chart.",
   "desk_size": 30,
-  "updated_at": "2026-12-19T07:36:49Z",
+  "updated_at": "2026-12-19T18:43:52Z",
   "items": [
     {
       "rank": 1,
       "title": "Black Clover Season 2",
       "score": 88,
       "mal_id": 61967,
-      "latest": 11,
-      "next_episode": 12,
-      "next_airing_at": 1797688800,
+      "latest": 12,
+      "next_episode": 13,
+      "next_airing_at": 1798293600,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
@@ -42,9 +42,9 @@
       "title": "Even the Student Council Has Its Holes!",
       "score": 75,
       "mal_id": 61578,
-      "latest": 10,
-      "next_episode": 11,
-      "next_airing_at": 1797694200,
+      "latest": 11,
+      "next_episode": 12,
+      "next_airing_at": 1798299000,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
@@ -160,28 +160,6 @@
     },
     {
       "rank": 15,
-      "title": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!",
-      "score": 62,
-      "mal_id": 62922,
-      "latest": 11,
-      "next_episode": 12,
-      "next_airing_at": 1797697800,
-      "latest_episode_aired": null,
-      "origin": "anilist"
-    },
-    {
-      "rank": 16,
-      "title": "Magical Explorer",
-      "score": 69,
-      "mal_id": 56733,
-      "latest": 12,
-      "next_episode": 13,
-      "next_airing_at": 1797692400,
-      "latest_episode_aired": null,
-      "origin": "anilist"
-    },
-    {
-      "rank": 17,
       "title": "Aoashi Season 2",
       "score": 82,
       "mal_id": 61603,
@@ -192,7 +170,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 18,
+      "rank": 16,
       "title": "Full Clearing Another World under a Goddess with Zero Believers",
       "score": 65,
       "mal_id": 63292,
@@ -203,7 +181,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 19,
+      "rank": 17,
       "title": "The Detective Is Already Dead Season 2",
       "score": 69,
       "mal_id": 52480,
@@ -214,18 +192,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 20,
-      "title": "So What's Wrong with Getting Reborn as a Goblin?",
-      "score": 64,
-      "mal_id": 63712,
-      "latest": 11,
-      "next_episode": 12,
-      "next_airing_at": 1797858000,
-      "latest_episode_aired": null,
-      "origin": "anilist"
-    },
-    {
-      "rank": 21,
+      "rank": 18,
       "title": "The World's Strongest Witch",
       "score": 71,
       "mal_id": 64084,
@@ -236,7 +203,18 @@
       "origin": "anilist"
     },
     {
-      "rank": 22,
+      "rank": 19,
+      "title": "So What's Wrong with Getting Reborn as a Goblin?",
+      "score": 64,
+      "mal_id": 63712,
+      "latest": 11,
+      "next_episode": 12,
+      "next_airing_at": 1797858000,
+      "latest_episode_aired": null,
+      "origin": "anilist"
+    },
+    {
+      "rank": 20,
       "title": "The Cold Sato-san is Only Sweet to Me",
       "score": 65,
       "mal_id": 63754,
@@ -247,7 +225,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 23,
+      "rank": 21,
       "title": "PSYREN",
       "score": 69,
       "mal_id": 63098,
@@ -258,9 +236,9 @@
       "origin": "anilist"
     },
     {
-      "rank": 24,
+      "rank": 22,
       "title": "The Iceblade Sorcerer Shall Rule the World II",
-      "score": 65,
+      "score": 66,
       "mal_id": 64254,
       "latest": 11,
       "next_episode": 12,
@@ -269,51 +247,18 @@
       "origin": "anilist"
     },
     {
-      "rank": 25,
-      "title": "Romelia War Chronicle",
-      "score": 74,
-      "mal_id": 59787,
-      "latest": 11,
-      "next_episode": 12,
-      "next_airing_at": 1797681600,
-      "latest_episode_aired": null,
-      "origin": "anilist"
-    },
-    {
-      "rank": 26,
-      "title": "A Tale of the Secret Saint",
-      "score": 69,
-      "mal_id": 61153,
-      "latest": 12,
-      "next_episode": 13,
-      "next_airing_at": 1797685200,
-      "latest_episode_aired": null,
-      "origin": "anilist"
-    },
-    {
-      "rank": 27,
+      "rank": 23,
       "title": "The Vermilion Mask",
       "score": 67,
       "mal_id": 61999,
-      "latest": 10,
-      "next_episode": 11,
-      "next_airing_at": 1797669000,
-      "latest_episode_aired": null,
-      "origin": "anilist"
-    },
-    {
-      "rank": 28,
-      "title": "Ranma1/2 (2024) Season 3",
-      "score": 79,
-      "mal_id": 63801,
       "latest": 11,
       "next_episode": 12,
-      "next_airing_at": 1797695700,
+      "next_airing_at": 1798273800,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
     {
-      "rank": 29,
+      "rank": 24,
       "title": "A Certain Dark Item",
       "score": 66,
       "mal_id": 61014,
@@ -324,13 +269,68 @@
       "origin": "anilist"
     },
     {
-      "rank": 30,
+      "rank": 25,
       "title": "Chitose Is in the Ramune Bottle 2nd Cour",
-      "score": 79,
+      "score": 78,
       "mal_id": 62484,
       "latest": 10,
       "next_episode": 11,
       "next_airing_at": 1797948000,
+      "latest_episode_aired": null,
+      "origin": "anilist"
+    },
+    {
+      "rank": 26,
+      "title": "Sasaki and Peeps Season 2",
+      "score": 70,
+      "mal_id": 58518,
+      "latest": 11,
+      "next_episode": 12,
+      "next_airing_at": 1798030800,
+      "latest_episode_aired": null,
+      "origin": "anilist"
+    },
+    {
+      "rank": 27,
+      "title": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
+      "score": 66,
+      "mal_id": 62753,
+      "latest": 11,
+      "next_episode": 12,
+      "next_airing_at": 1797777000,
+      "latest_episode_aired": null,
+      "origin": "anilist"
+    },
+    {
+      "rank": 28,
+      "title": "My Girlfriend's Friend",
+      "score": 48,
+      "mal_id": 64131,
+      "latest": 11,
+      "next_episode": 12,
+      "next_airing_at": 1797782700,
+      "latest_episode_aired": null,
+      "origin": "anilist"
+    },
+    {
+      "rank": 29,
+      "title": "Devils' Crest",
+      "score": 52,
+      "mal_id": 63045,
+      "latest": 8,
+      "next_episode": 9,
+      "next_airing_at": 1798200000,
+      "latest_episode_aired": null,
+      "origin": "anilist"
+    },
+    {
+      "rank": 30,
+      "title": "#I'm Looking For a Zombie",
+      "score": 58,
+      "mal_id": 62524,
+      "latest": 11,
+      "next_episode": 12,
+      "next_airing_at": 1798295400,
       "latest_episode_aired": null,
       "origin": "anilist"
     }

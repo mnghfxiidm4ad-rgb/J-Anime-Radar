@@ -1,6 +1,6 @@
 {
   "season": "2026-SUMMER",
-  "updated_at": "2026-12-19T07:36:49Z",
+  "updated_at": "2026-12-19T18:43:52Z",
   "anime": {
     "59193": {
       "title": "Mushoku Tensei: Jobless Reincarnation Season 3",
@@ -1399,6 +1399,11 @@
           "slug": "black-clover-season-2-ep11",
           "source": "gemini",
           "generated_at": "2026-12-12T16:49:30Z"
+        },
+        "12": {
+          "slug": "black-clover-season-2-ep12",
+          "source": "gemini",
+          "generated_at": "2026-12-19T18:41:36Z"
         }
       }
     },
@@ -1509,6 +1514,11 @@
           "slug": "even-the-student-council-has-its-holes-ep10",
           "source": "gemini",
           "generated_at": "2026-12-12T16:43:16Z"
+        },
+        "11": {
+          "slug": "even-the-student-council-has-its-holes-ep11",
+          "source": "gemini",
+          "generated_at": "2026-12-19T18:40:09Z"
         }
       }
     },
@@ -2124,6 +2134,26 @@
           "slug": "so-what-s-wrong-with-getting-reborn-as-a-goblin-ep11",
           "source": "gemini",
           "generated_at": "2026-12-18T19:18:54Z"
+        }
+      }
+    },
+    "64084": {
+      "title": "The World's Strongest Witch",
+      "episodes": {
+        "11": {
+          "slug": "the-world-s-strongest-witch-ep11",
+          "source": "gemini",
+          "generated_at": "2026-12-19T18:42:23Z"
+        }
+      }
+    },
+    "63754": {
+      "title": "The Cold Sato-san is Only Sweet to Me",
+      "episodes": {
+        "11": {
+          "slug": "the-cold-sato-san-is-only-sweet-to-me-ep11",
+          "source": "gemini",
+          "generated_at": "2026-12-19T18:43:40Z"
         }
       }
     }
