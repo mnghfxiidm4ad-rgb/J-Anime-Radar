@@ -1,6 +1,6 @@
 {
   "season": "2026-SUMMER",
-  "updated_at": "2026-12-20T07:45:44Z",
+  "updated_at": "2026-12-20T18:49:44Z",
   "anime": {
     "59193": {
       "title": "Mushoku Tensei: Jobless Reincarnation Season 3",
@@ -1459,6 +1459,11 @@
           "slug": "blue-box-season-2-ep10",
           "source": "gemini",
           "generated_at": "2026-12-13T15:51:37Z"
+        },
+        "11": {
+          "slug": "blue-box-season-2-ep11",
+          "source": "gemini",
+          "generated_at": "2026-12-20T18:46:34Z"
         }
       }
     },
@@ -1774,6 +1779,11 @@
           "slug": "reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship-ep11",
           "source": "gemini",
           "generated_at": "2026-12-13T15:48:06Z"
+        },
+        "12": {
+          "slug": "reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship-ep12",
+          "source": "gemini",
+          "generated_at": "2026-12-20T18:44:53Z"
         }
       }
     },
@@ -2034,6 +2044,11 @@
           "slug": "dragon-ball-super-beerus-ep10",
           "source": "gemini",
           "generated_at": "2026-12-13T15:47:14Z"
+        },
+        "11": {
+          "slug": "dragon-ball-super-beerus-ep11",
+          "source": "gemini",
+          "generated_at": "2026-12-20T18:43:40Z"
         }
       }
     },
@@ -2124,6 +2139,11 @@
           "slug": "full-clearing-another-world-under-a-goddess-with-zero-believers-ep10",
           "source": "gemini",
           "generated_at": "2026-12-13T15:45:22Z"
+        },
+        "11": {
+          "slug": "full-clearing-another-world-under-a-goddess-with-zero-believers-ep11",
+          "source": "gemini",
+          "generated_at": "2026-12-20T18:42:10Z"
         }
       }
     },
@@ -2154,6 +2174,26 @@
           "slug": "the-cold-sato-san-is-only-sweet-to-me-ep11",
           "source": "gemini",
           "generated_at": "2026-12-19T18:43:40Z"
+        }
+      }
+    },
+    "64254": {
+      "title": "The Iceblade Sorcerer Shall Rule the World II",
+      "episodes": {
+        "11": {
+          "slug": "the-iceblade-sorcerer-shall-rule-the-world-ii-ep11",
+          "source": "gemini",
+          "generated_at": "2026-12-20T18:48:18Z"
+        }
+      }
+    },
+    "63098": {
+      "title": "PSYREN",
+      "episodes": {
+        "8": {
+          "slug": "psyren-ep8",
+          "source": "gemini",
+          "generated_at": "2026-12-20T18:49:32Z"
         }
       }
     }
