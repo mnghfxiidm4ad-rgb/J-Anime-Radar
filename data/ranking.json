@@ -2,7 +2,7 @@
   "source": "anilist",
   "source_label": "AniList popularity among currently airing TV/ONA, including 2-cour titles that started last season. Not a Japanese TV ratings chart.",
   "desk_size": 30,
-  "updated_at": "2026-12-20T20:43:30Z",
+  "updated_at": "2026-12-20T21:58:53Z",
   "items": [
     {
       "rank": 1,
@@ -270,17 +270,6 @@
     },
     {
       "rank": 25,
-      "title": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
-      "score": 66,
-      "mal_id": 62753,
-      "latest": null,
-      "next_episode": null,
-      "next_airing_at": null,
-      "latest_episode_aired": null,
-      "origin": "anilist"
-    },
-    {
-      "rank": 26,
       "title": "Devils' Crest",
       "score": 52,
       "mal_id": 63045,
@@ -291,7 +280,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 27,
+      "rank": 26,
       "title": "#I'm Looking For a Zombie",
       "score": 58,
       "mal_id": 62524,
@@ -302,7 +291,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 28,
+      "rank": 27,
       "title": "Magic Knight Rayearth (2026)",
       "score": 69,
       "mal_id": 59204,
@@ -313,7 +302,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 29,
+      "rank": 28,
       "title": "Mission: Yozakura Family Season 2 Part 2",
       "score": 74,
       "mal_id": 64503,
@@ -324,13 +313,24 @@
       "origin": "anilist"
     },
     {
-      "rank": 30,
+      "rank": 29,
       "title": "DemVAMPS",
       "score": 66,
       "mal_id": 65170,
       "latest": null,
       "next_episode": null,
       "next_airing_at": null,
+      "latest_episode_aired": null,
+      "origin": "anilist"
+    },
+    {
+      "rank": 30,
+      "title": "The Seven Knights of the Marronnier Kingdom",
+      "score": 71,
+      "mal_id": 64326,
+      "latest": 11,
+      "next_episode": 12,
+      "next_airing_at": 1798277100,
       "latest_episode_aired": null,
       "origin": "anilist"
     }
