@@ -2,7 +2,7 @@
   "source": "anilist",
   "source_label": "AniList popularity among currently airing TV/ONA, including 2-cour titles that started last season. Not a Japanese TV ratings chart.",
   "desk_size": 30,
-  "updated_at": "2026-12-22T08:37:51Z",
+  "updated_at": "2026-12-22T20:33:58Z",
   "items": [
     {
       "rank": 1,
@@ -50,17 +50,6 @@
     },
     {
       "rank": 5,
-      "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-      "score": 73,
-      "mal_id": 63431,
-      "latest": 11,
-      "next_episode": 12,
-      "next_airing_at": 1797951600,
-      "latest_episode_aired": null,
-      "origin": "anilist"
-    },
-    {
-      "rank": 6,
       "title": "Blue Box Season 2",
       "score": 83,
       "mal_id": 61323,
@@ -71,7 +60,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "The Ramparts of Ice Season 2",
       "score": 84,
       "mal_id": 64534,
@@ -82,7 +71,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "Tokyo Revengers: War of the Three Titans Arc",
       "score": 78,
       "mal_id": 59088,
@@ -93,7 +82,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "A Returner's Magic Should be Special Season 2",
       "score": 69,
       "mal_id": 57612,
@@ -104,18 +93,18 @@
       "origin": "anilist"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "Nia Liston: The Merciless Maiden",
       "score": 73,
       "mal_id": 63382,
-      "latest": 11,
-      "next_episode": 12,
-      "next_airing_at": 1797942300,
+      "latest": 12,
+      "next_episode": 13,
+      "next_airing_at": 1799151900,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
       "score": 68,
       "mal_id": 60948,
@@ -126,7 +115,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "title": "Dragon Ball Super: Beerus",
       "score": 80,
       "mal_id": 63367,
@@ -137,7 +126,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "title": "Full Clearing Another World under a Goddess with Zero Believers",
       "score": 65,
       "mal_id": 63292,
@@ -148,7 +137,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "title": "The Detective Is Already Dead Season 2",
       "score": 69,
       "mal_id": 52480,
@@ -159,7 +148,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "title": "The World's Strongest Witch",
       "score": 71,
       "mal_id": 64084,
@@ -170,18 +159,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 16,
-      "title": "The Cold Sato-san is Only Sweet to Me",
-      "score": 65,
-      "mal_id": 63754,
-      "latest": 11,
-      "next_episode": 12,
-      "next_airing_at": 1797944400,
-      "latest_episode_aired": null,
-      "origin": "anilist"
-    },
-    {
-      "rank": 17,
+      "rank": 15,
       "title": "PSYREN",
       "score": 69,
       "mal_id": 63098,
@@ -192,7 +170,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 18,
+      "rank": 16,
       "title": "The Iceblade Sorcerer Shall Rule the World II",
       "score": 65,
       "mal_id": 64254,
@@ -203,7 +181,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 19,
+      "rank": 17,
       "title": "The Vermilion Mask",
       "score": 67,
       "mal_id": 61999,
@@ -214,7 +192,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 20,
+      "rank": 18,
       "title": "A Certain Dark Item",
       "score": 66,
       "mal_id": 61014,
@@ -225,18 +203,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 21,
-      "title": "Chitose Is in the Ramune Bottle 2nd Cour",
-      "score": 79,
-      "mal_id": 62484,
-      "latest": 10,
-      "next_episode": 11,
-      "next_airing_at": 1797948000,
-      "latest_episode_aired": null,
-      "origin": "anilist"
-    },
-    {
-      "rank": 22,
+      "rank": 19,
       "title": "Sasaki and Peeps Season 2",
       "score": 70,
       "mal_id": 58518,
@@ -247,7 +214,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 23,
+      "rank": 20,
       "title": "Devils' Crest",
       "score": 52,
       "mal_id": 63045,
@@ -258,7 +225,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 24,
+      "rank": 21,
       "title": "#I'm Looking For a Zombie",
       "score": 58,
       "mal_id": 62524,
@@ -269,7 +236,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 25,
+      "rank": 22,
       "title": "Magic Knight Rayearth (2026)",
       "score": 69,
       "mal_id": 59204,
@@ -280,7 +247,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 26,
+      "rank": 23,
       "title": "Mission: Yozakura Family Season 2 Part 2",
       "score": 73,
       "mal_id": 64503,
@@ -291,7 +258,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 27,
+      "rank": 24,
       "title": "DemVAMPS",
       "score": 66,
       "mal_id": 65170,
@@ -302,7 +269,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 28,
+      "rank": 25,
       "title": "The Seven Knights of the Marronnier Kingdom",
       "score": 71,
       "mal_id": 64326,
@@ -313,24 +280,57 @@
       "origin": "anilist"
     },
     {
-      "rank": 29,
+      "rank": 26,
       "title": "Suikoden",
       "score": 57,
       "mal_id": 61140,
+      "latest": 12,
+      "next_episode": 13,
+      "next_airing_at": 1798554600,
+      "latest_episode_aired": null,
+      "origin": "anilist"
+    },
+    {
+      "rank": 27,
+      "title": "HORROR COLLECTOR",
+      "score": 52,
+      "mal_id": 63053,
       "latest": 11,
       "next_episode": 12,
-      "next_airing_at": 1797949800,
+      "next_airing_at": 1798296300,
+      "latest_episode_aired": null,
+      "origin": "anilist"
+    },
+    {
+      "rank": 28,
+      "title": "From Far Away",
+      "score": 70,
+      "mal_id": 63753,
+      "latest": 12,
+      "next_episode": 13,
+      "next_airing_at": 1798988400,
+      "latest_episode_aired": null,
+      "origin": "anilist"
+    },
+    {
+      "rank": 29,
+      "title": "Ace of the Diamond act II -Second Season-",
+      "score": 83,
+      "mal_id": 64505,
+      "latest": 11,
+      "next_episode": 12,
+      "next_airing_at": 1798360200,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
     {
       "rank": 30,
-      "title": "Super Psychic Policeman Chojo",
-      "score": 65,
-      "mal_id": 62696,
+      "title": "TETSURYO! Meet With Tetsudou Musume",
+      "score": 61,
+      "mal_id": 62615,
       "latest": 11,
       "next_episode": 12,
-      "next_airing_at": 1797948000,
+      "next_airing_at": 1798124400,
       "latest_episode_aired": null,
       "origin": "anilist"
     }
