@@ -2,7 +2,7 @@
   "source": "anilist",
   "source_label": "AniList popularity among currently airing TV/ONA, including 2-cour titles that started last season. Not a Japanese TV ratings chart.",
   "desk_size": 30,
-  "updated_at": "2026-12-23T22:10:50Z",
+  "updated_at": "2026-12-23T23:34:46Z",
   "items": [
     {
       "rank": 1,
@@ -325,12 +325,12 @@
     },
     {
       "rank": 30,
-      "title": "Dandivine",
-      "score": 49,
-      "mal_id": 64344,
-      "latest": null,
-      "next_episode": null,
-      "next_airing_at": null,
+      "title": "Umayuru: Full Gate!",
+      "score": 71,
+      "mal_id": 64867,
+      "latest": 12,
+      "next_episode": 13,
+      "next_airing_at": 1798372800,
       "latest_episode_aired": null,
       "origin": "anilist"
     }
