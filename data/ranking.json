@@ -2,7 +2,7 @@
   "source": "anilist",
   "source_label": "AniList popularity among currently airing TV/ONA, including 2-cour titles that started last season. Not a Japanese TV ratings chart.",
   "desk_size": 30,
-  "updated_at": "2026-12-23T08:31:32Z",
+  "updated_at": "2026-12-23T20:17:38Z",
   "items": [
     {
       "rank": 1,
@@ -83,17 +83,6 @@
     },
     {
       "rank": 8,
-      "title": "A Returner's Magic Should be Special Season 2",
-      "score": 69,
-      "mal_id": 57612,
-      "latest": 11,
-      "next_episode": 12,
-      "next_airing_at": 1798040700,
-      "latest_episode_aired": null,
-      "origin": "anilist"
-    },
-    {
-      "rank": 9,
       "title": "Nia Liston: The Merciless Maiden",
       "score": 73,
       "mal_id": 63382,
@@ -104,7 +93,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
       "score": 68,
       "mal_id": 60948,
@@ -115,7 +104,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "title": "Dragon Ball Super: Beerus",
       "score": 80,
       "mal_id": 63367,
@@ -126,7 +115,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "title": "Full Clearing Another World under a Goddess with Zero Believers",
       "score": 65,
       "mal_id": 63292,
@@ -137,29 +126,18 @@
       "origin": "anilist"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "title": "The Detective Is Already Dead Season 2",
       "score": 69,
       "mal_id": 52480,
-      "latest": 11,
-      "next_episode": 12,
-      "next_airing_at": 1798029000,
+      "latest": 12,
+      "next_episode": 13,
+      "next_airing_at": 1798633800,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
     {
-      "rank": 14,
-      "title": "The World's Strongest Witch",
-      "score": 71,
-      "mal_id": 64084,
-      "latest": 11,
-      "next_episode": 12,
-      "next_airing_at": 1798030800,
-      "latest_episode_aired": null,
-      "origin": "anilist"
-    },
-    {
-      "rank": 15,
+      "rank": 13,
       "title": "PSYREN",
       "score": 69,
       "mal_id": 63098,
@@ -170,7 +148,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 16,
+      "rank": 14,
       "title": "The Iceblade Sorcerer Shall Rule the World II",
       "score": 65,
       "mal_id": 64254,
@@ -181,7 +159,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 17,
+      "rank": 15,
       "title": "The Vermilion Mask",
       "score": 67,
       "mal_id": 61999,
@@ -192,7 +170,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 18,
+      "rank": 16,
       "title": "A Certain Dark Item",
       "score": 66,
       "mal_id": 61014,
@@ -203,18 +181,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 19,
-      "title": "Sasaki and Peeps Season 2",
-      "score": 70,
-      "mal_id": 58518,
-      "latest": 11,
-      "next_episode": 12,
-      "next_airing_at": 1798030800,
-      "latest_episode_aired": null,
-      "origin": "anilist"
-    },
-    {
-      "rank": 20,
+      "rank": 17,
       "title": "Devils' Crest",
       "score": 52,
       "mal_id": 63045,
@@ -225,7 +192,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 21,
+      "rank": 18,
       "title": "#I'm Looking For a Zombie",
       "score": 58,
       "mal_id": 62524,
@@ -236,7 +203,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 22,
+      "rank": 19,
       "title": "Magic Knight Rayearth (2026)",
       "score": 69,
       "mal_id": 59204,
@@ -247,7 +214,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 23,
+      "rank": 20,
       "title": "Mission: Yozakura Family Season 2 Part 2",
       "score": 73,
       "mal_id": 64503,
@@ -258,7 +225,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 24,
+      "rank": 21,
       "title": "DemVAMPS",
       "score": 66,
       "mal_id": 65170,
@@ -269,7 +236,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 25,
+      "rank": 22,
       "title": "The Seven Knights of the Marronnier Kingdom",
       "score": 71,
       "mal_id": 64326,
@@ -280,7 +247,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 26,
+      "rank": 23,
       "title": "Suikoden",
       "score": 57,
       "mal_id": 61140,
@@ -291,9 +258,9 @@
       "origin": "anilist"
     },
     {
-      "rank": 27,
+      "rank": 24,
       "title": "HORROR COLLECTOR",
-      "score": 52,
+      "score": 51,
       "mal_id": 63053,
       "latest": 11,
       "next_episode": 12,
@@ -302,7 +269,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 28,
+      "rank": 25,
       "title": "From Far Away",
       "score": 70,
       "mal_id": 63753,
@@ -313,9 +280,9 @@
       "origin": "anilist"
     },
     {
-      "rank": 29,
+      "rank": 26,
       "title": "Ace of the Diamond act II -Second Season-",
-      "score": 83,
+      "score": 84,
       "mal_id": 64505,
       "latest": 11,
       "next_episode": 12,
@@ -324,13 +291,46 @@
       "origin": "anilist"
     },
     {
-      "rank": 30,
+      "rank": 27,
       "title": "TETSURYO! Meet With Tetsudou Musume",
       "score": 61,
       "mal_id": 62615,
       "latest": 11,
       "next_episode": 12,
       "next_airing_at": 1798124400,
+      "latest_episode_aired": null,
+      "origin": "anilist"
+    },
+    {
+      "rank": 28,
+      "title": "Girls und Panzer: Motto Love Love Sakusen desu!",
+      "score": 75,
+      "mal_id": 61227,
+      "latest": 11,
+      "next_episode": 12,
+      "next_airing_at": 1798122600,
+      "latest_episode_aired": null,
+      "origin": "anilist"
+    },
+    {
+      "rank": 29,
+      "title": "HOTEL INHUMANS Season 2",
+      "score": 62,
+      "mal_id": 62590,
+      "latest": 12,
+      "next_episode": 13,
+      "next_airing_at": 1798382700,
+      "latest_episode_aired": null,
+      "origin": "anilist"
+    },
+    {
+      "rank": 30,
+      "title": "Dandivine",
+      "score": 49,
+      "mal_id": 64344,
+      "latest": null,
+      "next_episode": null,
+      "next_airing_at": null,
       "latest_episode_aired": null,
       "origin": "anilist"
     }
