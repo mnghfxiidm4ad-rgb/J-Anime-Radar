@@ -2,7 +2,7 @@
   "source": "anilist",
   "source_label": "AniList popularity among currently airing TV/ONA, including 2-cour titles that started last season. Not a Japanese TV ratings chart.",
   "desk_size": 30,
-  "updated_at": "2026-12-22T23:37:00Z",
+  "updated_at": "2026-12-23T08:31:32Z",
   "items": [
     {
       "rank": 1,
@@ -286,7 +286,7 @@
       "mal_id": 61140,
       "latest": 12,
       "next_episode": 13,
-      "next_airing_at": 1798554600,
+      "next_airing_at": 1799159400,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
