@@ -1,6 +1,6 @@
 {
   "season": "2026-SUMMER",
-  "updated_at": "2026-12-24T08:30:46Z",
+  "updated_at": "2026-12-24T20:08:27Z",
   "anime": {
     "59193": {
       "title": "Mushoku Tensei: Jobless Reincarnation Season 3",
@@ -2279,6 +2279,26 @@
           "slug": "magic-knight-rayearth-2026-ep10",
           "source": "gemini",
           "generated_at": "2026-12-23T20:17:26Z"
+        }
+      }
+    },
+    "64326": {
+      "title": "The Seven Knights of the Marronnier Kingdom",
+      "episodes": {
+        "11": {
+          "slug": "the-seven-knights-of-the-marronnier-kingdom-ep11",
+          "source": "gemini",
+          "generated_at": "2026-12-24T20:07:38Z"
+        }
+      }
+    },
+    "61140": {
+      "title": "Suikoden",
+      "episodes": {
+        "12": {
+          "slug": "suikoden-ep12",
+          "source": "gemini",
+          "generated_at": "2026-12-24T20:08:15Z"
         }
       }
     }
