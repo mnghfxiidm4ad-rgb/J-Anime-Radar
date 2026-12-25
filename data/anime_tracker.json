@@ -1,6 +1,6 @@
 {
   "season": "2026-SUMMER",
-  "updated_at": "2026-12-25T08:45:31Z",
+  "updated_at": "2026-12-25T20:13:01Z",
   "anime": {
     "59193": {
       "title": "Mushoku Tensei: Jobless Reincarnation Season 3",
@@ -2239,6 +2239,11 @@
           "slug": "devils-crest-ep8",
           "source": "gemini",
           "generated_at": "2026-12-22T20:29:29Z"
+        },
+        "9": {
+          "slug": "devils-crest-ep9",
+          "source": "gemini",
+          "generated_at": "2026-12-25T20:04:04Z"
         }
       }
     },
@@ -2299,6 +2304,36 @@
           "slug": "suikoden-ep12",
           "source": "gemini",
           "generated_at": "2026-12-24T20:08:15Z"
+        }
+      }
+    },
+    "64505": {
+      "title": "Ace of the Diamond act II -Second Season-",
+      "episodes": {
+        "11": {
+          "slug": "ace-of-the-diamond-act-ii-second-season-ep11",
+          "source": "gemini",
+          "generated_at": "2026-12-25T20:07:25Z"
+        }
+      }
+    },
+    "63053": {
+      "title": "HORROR COLLECTOR",
+      "episodes": {
+        "11": {
+          "slug": "horror-collector-ep11",
+          "source": "gemini",
+          "generated_at": "2026-12-25T20:09:36Z"
+        }
+      }
+    },
+    "63753": {
+      "title": "From Far Away",
+      "episodes": {
+        "12": {
+          "slug": "from-far-away-ep12",
+          "source": "gemini",
+          "generated_at": "2026-12-25T20:12:49Z"
         }
       }
     }
