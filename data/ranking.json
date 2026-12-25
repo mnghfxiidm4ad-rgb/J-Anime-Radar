@@ -2,7 +2,7 @@
   "source": "anilist",
   "source_label": "AniList popularity among currently airing TV/ONA, including 2-cour titles that started last season. Not a Japanese TV ratings chart.",
   "desk_size": 30,
-  "updated_at": "2026-12-25T22:10:49Z",
+  "updated_at": "2026-12-25T23:14:03Z",
   "items": [
     {
       "rank": 1,
@@ -270,17 +270,6 @@
     },
     {
       "rank": 25,
-      "title": "Ghost Meets Gal!",
-      "score": 56,
-      "mal_id": 64718,
-      "latest": 13,
-      "next_episode": 14,
-      "next_airing_at": 1798239600,
-      "latest_episode_aired": null,
-      "origin": "anilist"
-    },
-    {
-      "rank": 26,
       "title": "Yi Nian Yongheng 4",
       "score": 71,
       "mal_id": 62248,
@@ -291,7 +280,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 27,
+      "rank": 26,
       "title": "Beyond Time's Gaze 2",
       "score": 77,
       "mal_id": 64398,
@@ -302,7 +291,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 28,
+      "rank": 27,
       "title": "Fanren Xiu Xian Zhuan Di Wu Ji",
       "score": 76,
       "mal_id": 63240,
@@ -313,7 +302,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 29,
+      "rank": 28,
       "title": "Pan Dorobou",
       "score": 52,
       "mal_id": 62039,
@@ -324,13 +313,24 @@
       "origin": "anilist"
     },
     {
-      "rank": 30,
+      "rank": 29,
       "title": "A Good Day to Ascend",
       "score": 66,
       "mal_id": 61619,
       "latest": 25,
       "next_episode": 26,
       "next_airing_at": 1798246800,
+      "latest_episode_aired": null,
+      "origin": "anilist"
+    },
+    {
+      "rank": 30,
+      "title": "I’m Dating a Dark Summoner Omake Shorts",
+      "score": 54,
+      "mal_id": 65169,
+      "latest": null,
+      "next_episode": null,
+      "next_airing_at": null,
       "latest_episode_aired": null,
       "origin": "anilist"
     }
