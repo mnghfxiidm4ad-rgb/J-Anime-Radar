@@ -1,6 +1,6 @@
 {
   "season": "2026-SUMMER",
-  "updated_at": "2026-12-26T08:23:02Z",
+  "updated_at": "2026-12-26T19:20:21Z",
   "anime": {
     "59193": {
       "title": "Mushoku Tensei: Jobless Reincarnation Season 3",
@@ -2294,6 +2294,11 @@
           "slug": "the-seven-knights-of-the-marronnier-kingdom-ep11",
           "source": "gemini",
           "generated_at": "2026-12-24T20:07:38Z"
+        },
+        "12": {
+          "slug": "the-seven-knights-of-the-marronnier-kingdom-ep12",
+          "source": "gemini",
+          "generated_at": "2026-12-26T19:04:29Z"
         }
       }
     },
@@ -2334,6 +2339,46 @@
           "slug": "from-far-away-ep12",
           "source": "gemini",
           "generated_at": "2026-12-25T20:12:49Z"
+        }
+      }
+    },
+    "63818": {
+      "title": "Battle Spirits [Re] Zekkai No Ku",
+      "episodes": {
+        "11": {
+          "slug": "battle-spirits-re-zekkai-no-ku-ep11",
+          "source": "gemini",
+          "generated_at": "2026-12-26T19:07:02Z"
+        }
+      }
+    },
+    "62590": {
+      "title": "HOTEL INHUMANS Season 2",
+      "episodes": {
+        "12": {
+          "slug": "hotel-inhumans-season-2-ep12",
+          "source": "gemini",
+          "generated_at": "2026-12-26T19:10:01Z"
+        }
+      }
+    },
+    "64867": {
+      "title": "Umayuru: Full Gate!",
+      "episodes": {
+        "12": {
+          "slug": "umayuru-full-gate-ep12",
+          "source": "gemini",
+          "generated_at": "2026-12-26T19:16:43Z"
+        }
+      }
+    },
+    "63157": {
+      "title": "KERORO☆",
+      "episodes": {
+        "12": {
+          "slug": "keroro-ep12",
+          "source": "gemini",
+          "generated_at": "2026-12-26T19:20:09Z"
         }
       }
     }
