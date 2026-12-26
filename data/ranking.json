@@ -2,7 +2,7 @@
   "source": "anilist",
   "source_label": "AniList popularity among currently airing TV/ONA, including 2-cour titles that started last season. Not a Japanese TV ratings chart.",
   "desk_size": 30,
-  "updated_at": "2026-12-25T23:14:03Z",
+  "updated_at": "2026-12-26T08:23:02Z",
   "items": [
     {
       "rank": 1,
@@ -295,9 +295,9 @@
       "title": "Fanren Xiu Xian Zhuan Di Wu Ji",
       "score": 76,
       "mal_id": 63240,
-      "latest": 29,
-      "next_episode": 30,
-      "next_airing_at": 1798254000,
+      "latest": 30,
+      "next_episode": 31,
+      "next_airing_at": 1798858800,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
@@ -317,9 +317,9 @@
       "title": "A Good Day to Ascend",
       "score": 66,
       "mal_id": 61619,
-      "latest": 25,
-      "next_episode": 26,
-      "next_airing_at": 1798246800,
+      "latest": 26,
+      "next_episode": 27,
+      "next_airing_at": 1798851600,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
