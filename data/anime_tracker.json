@@ -1,6 +1,6 @@
 {
   "season": "2026-SUMMER",
-  "updated_at": "2026-12-27T19:13:54Z",
+  "updated_at": "2026-12-27T21:36:54Z",
   "anime": {
     "59193": {
       "title": "Mushoku Tensei: Jobless Reincarnation Season 3",
@@ -2424,6 +2424,16 @@
           "slug": "a-good-day-to-ascend-ep26",
           "source": "gemini",
           "generated_at": "2026-12-27T19:13:42Z"
+        }
+      }
+    },
+    "65184": {
+      "title": "Hotaru no Yomeiri: Choitashi",
+      "episodes": {
+        "11": {
+          "slug": "hotaru-no-yomeiri-choitashi-ep11",
+          "source": "gemini",
+          "generated_at": "2026-12-27T21:36:42Z"
         }
       }
     }
