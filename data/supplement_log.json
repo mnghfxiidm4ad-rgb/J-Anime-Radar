@@ -1,18 +1,6 @@
 {
   "entries": [
     {
-      "mal_id": 63754,
-      "slug": "recommended-the-cold-sato-san-is-only-sweet-to-me-20261127",
-      "kind": "offrank",
-      "posted_at": "2026-11-27T10:55:27Z"
-    },
-    {
-      "mal_id": 63712,
-      "slug": "recommended-so-what-s-wrong-with-getting-reborn-as-a-goblin-20261127",
-      "kind": "offrank",
-      "posted_at": "2026-11-27T11:03:02Z"
-    },
-    {
       "mal_id": 63292,
       "slug": "recommended-full-clearing-another-world-under-a-goddess-with-zero-believers-20261128",
       "kind": "offrank",
@@ -449,7 +437,13 @@
       "slug": "recommended-sirotan",
       "kind": "offrank",
       "posted_at": "2026-12-27T08:34:14Z"
+    },
+    {
+      "mal_id": 64848,
+      "slug": "recommended-duel-masters-lost-danzai-no-shounen",
+      "kind": "offrank",
+      "posted_at": "2026-12-27T19:16:52Z"
     }
   ],
-  "updated_at": "2026-12-27T08:34:14Z"
+  "updated_at": "2026-12-27T19:16:52Z"
 }

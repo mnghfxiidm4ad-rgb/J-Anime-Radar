@@ -1,6 +1,6 @@
 {
   "season": "2026-SUMMER",
-  "updated_at": "2026-12-27T08:33:39Z",
+  "updated_at": "2026-12-27T19:13:54Z",
   "anime": {
     "59193": {
       "title": "Mushoku Tensei: Jobless Reincarnation Season 3",
@@ -2369,6 +2369,11 @@
           "slug": "umayuru-full-gate-ep12",
           "source": "gemini",
           "generated_at": "2026-12-26T19:16:43Z"
+        },
+        "13": {
+          "slug": "umayuru-full-gate-ep13",
+          "source": "gemini",
+          "generated_at": "2026-12-27T19:04:12Z"
         }
       }
     },
@@ -2409,6 +2414,16 @@
           "slug": "fanren-xiu-xian-zhuan-di-wu-ji-ep30",
           "source": "gemini",
           "generated_at": "2026-12-27T08:33:27Z"
+        }
+      }
+    },
+    "61619": {
+      "title": "A Good Day to Ascend",
+      "episodes": {
+        "26": {
+          "slug": "a-good-day-to-ascend-ep26",
+          "source": "gemini",
+          "generated_at": "2026-12-27T19:13:42Z"
         }
       }
     }
