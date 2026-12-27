@@ -1,6 +1,6 @@
 {
   "season": "2026-SUMMER",
-  "updated_at": "2026-12-27T21:36:54Z",
+  "updated_at": "2026-12-27T22:42:58Z",
   "anime": {
     "59193": {
       "title": "Mushoku Tensei: Jobless Reincarnation Season 3",
@@ -2054,6 +2054,11 @@
           "slug": "dragon-ball-super-beerus-ep11",
           "source": "gemini",
           "generated_at": "2026-12-20T18:43:40Z"
+        },
+        "12": {
+          "slug": "dragon-ball-super-beerus-ep12",
+          "source": "gemini",
+          "generated_at": "2026-12-27T22:42:46Z"
         }
       }
     },
