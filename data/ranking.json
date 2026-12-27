@@ -2,21 +2,10 @@
   "source": "anilist",
   "source_label": "AniList popularity among currently airing TV/ONA, including 2-cour titles that started last season. Not a Japanese TV ratings chart.",
   "desk_size": 30,
-  "updated_at": "2026-12-26T22:30:32Z",
+  "updated_at": "2026-12-27T08:33:39Z",
   "items": [
     {
       "rank": 1,
-      "title": "Blue Box Season 2",
-      "score": 83,
-      "mal_id": 61323,
-      "latest": 11,
-      "next_episode": 12,
-      "next_airing_at": 1798356600,
-      "latest_episode_aired": null,
-      "origin": "anilist"
-    },
-    {
-      "rank": 2,
       "title": "Nia Liston: The Merciless Maiden",
       "score": 73,
       "mal_id": 63382,
@@ -27,7 +16,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
       "score": 68,
       "mal_id": 60948,
@@ -38,7 +27,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "Dragon Ball Super: Beerus",
       "score": 79,
       "mal_id": 63367,
@@ -49,7 +38,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "Full Clearing Another World under a Goddess with Zero Believers",
       "score": 65,
       "mal_id": 63292,
@@ -60,7 +49,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "The Detective Is Already Dead Season 2",
       "score": 69,
       "mal_id": 52480,
@@ -71,7 +60,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "PSYREN",
       "score": 69,
       "mal_id": 63098,
@@ -82,7 +71,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "Devils' Crest",
       "score": 52,
       "mal_id": 63045,
@@ -93,7 +82,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "Magic Knight Rayearth (2026)",
       "score": 69,
       "mal_id": 59204,
@@ -104,18 +93,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 10,
-      "title": "Mission: Yozakura Family Season 2 Part 2",
-      "score": 73,
-      "mal_id": 64503,
-      "latest": 11,
-      "next_episode": 12,
-      "next_airing_at": 1798358400,
-      "latest_episode_aired": null,
-      "origin": "anilist"
-    },
-    {
-      "rank": 11,
+      "rank": 9,
       "title": "DemVAMPS",
       "score": 66,
       "mal_id": 65170,
@@ -126,7 +104,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 12,
+      "rank": 10,
       "title": "The Seven Knights of the Marronnier Kingdom",
       "score": 72,
       "mal_id": 64326,
@@ -137,7 +115,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 13,
+      "rank": 11,
       "title": "Suikoden",
       "score": 57,
       "mal_id": 61140,
@@ -148,7 +126,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 14,
+      "rank": 12,
       "title": "From Far Away",
       "score": 70,
       "mal_id": 63753,
@@ -159,7 +137,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 15,
+      "rank": 13,
       "title": "Ace of the Diamond act II -Second Season-",
       "score": 84,
       "mal_id": 64505,
@@ -170,7 +148,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 16,
+      "rank": 14,
       "title": "HOTEL INHUMANS Season 2",
       "score": 62,
       "mal_id": 62590,
@@ -181,7 +159,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 17,
+      "rank": 15,
       "title": "Umayuru: Full Gate!",
       "score": 71,
       "mal_id": 64867,
@@ -192,7 +170,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 18,
+      "rank": 16,
       "title": "Battle Spirits [Re] Zekkai No Ku",
       "score": 52,
       "mal_id": 63818,
@@ -203,7 +181,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 19,
+      "rank": 17,
       "title": "KERORO☆",
       "score": 59,
       "mal_id": 63157,
@@ -214,7 +192,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 20,
+      "rank": 18,
       "title": "Yi Nian Yongheng 4",
       "score": 71,
       "mal_id": 62248,
@@ -225,18 +203,18 @@
       "origin": "anilist"
     },
     {
-      "rank": 21,
+      "rank": 19,
       "title": "Beyond Time's Gaze 2",
       "score": 77,
       "mal_id": 64398,
-      "latest": 27,
-      "next_episode": 28,
-      "next_airing_at": 1798336800,
+      "latest": 28,
+      "next_episode": 29,
+      "next_airing_at": 1798941600,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
     {
-      "rank": 22,
+      "rank": 20,
       "title": "Fanren Xiu Xian Zhuan Di Wu Ji",
       "score": 76,
       "mal_id": 63240,
@@ -247,7 +225,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 23,
+      "rank": 21,
       "title": "Pan Dorobou",
       "score": 53,
       "mal_id": 62039,
@@ -258,7 +236,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 24,
+      "rank": 22,
       "title": "I’m Dating a Dark Summoner Omake Shorts",
       "score": 55,
       "mal_id": 65169,
@@ -269,7 +247,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 25,
+      "rank": 23,
       "title": "A Good Day to Ascend",
       "score": 66,
       "mal_id": 61619,
@@ -280,7 +258,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 26,
+      "rank": 24,
       "title": "Hotaru no Yomeiri: Choitashi",
       "score": null,
       "mal_id": 65184,
@@ -291,7 +269,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 27,
+      "rank": 25,
       "title": "GuAn",
       "score": 68,
       "mal_id": 62789,
@@ -302,7 +280,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 28,
+      "rank": 26,
       "title": "Oushun Jogakuen no Danyuu",
       "score": 57,
       "mal_id": 214551,
@@ -313,7 +291,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 29,
+      "rank": 27,
       "title": "Oriental Martial Academy",
       "score": 56,
       "mal_id": 62707,
@@ -324,13 +302,35 @@
       "origin": "anilist"
     },
     {
-      "rank": 30,
+      "rank": 28,
       "title": "The Guardian of Daxia",
       "score": null,
       "mal_id": 62218,
       "latest": 28,
       "next_episode": 29,
       "next_airing_at": 1798596000,
+      "latest_episode_aired": null,
+      "origin": "anilist"
+    },
+    {
+      "rank": 29,
+      "title": "Sirotan",
+      "score": null,
+      "mal_id": 63901,
+      "latest": null,
+      "next_episode": null,
+      "next_airing_at": null,
+      "latest_episode_aired": null,
+      "origin": "anilist"
+    },
+    {
+      "rank": 30,
+      "title": "Duel Masters LOST: Danzai no Shounen",
+      "score": null,
+      "mal_id": 64848,
+      "latest": null,
+      "next_episode": null,
+      "next_airing_at": null,
       "latest_episode_aired": null,
       "origin": "anilist"
     }

@@ -1,6 +1,6 @@
 {
   "season": "2026-SUMMER",
-  "updated_at": "2026-12-26T22:30:32Z",
+  "updated_at": "2026-12-27T08:33:39Z",
   "anime": {
     "59193": {
       "title": "Mushoku Tensei: Jobless Reincarnation Season 3",
@@ -2389,6 +2389,26 @@
           "slug": "yi-nian-yongheng-4-ep25",
           "source": "gemini",
           "generated_at": "2026-12-26T21:10:04Z"
+        }
+      }
+    },
+    "64398": {
+      "title": "Beyond Time's Gaze 2",
+      "episodes": {
+        "28": {
+          "slug": "beyond-time-s-gaze-2-ep28",
+          "source": "gemini",
+          "generated_at": "2026-12-27T08:32:42Z"
+        }
+      }
+    },
+    "63240": {
+      "title": "Fanren Xiu Xian Zhuan Di Wu Ji",
+      "episodes": {
+        "30": {
+          "slug": "fanren-xiu-xian-zhuan-di-wu-ji-ep30",
+          "source": "gemini",
+          "generated_at": "2026-12-27T08:33:27Z"
         }
       }
     }
