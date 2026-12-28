@@ -2,7 +2,7 @@
   "source": "anilist",
   "source_label": "AniList popularity among currently airing TV/ONA, including 2-cour titles that started last season. Not a Japanese TV ratings chart.",
   "desk_size": 30,
-  "updated_at": "2026-12-27T22:42:58Z",
+  "updated_at": "2026-12-28T09:31:14Z",
   "items": [
     {
       "rank": 1,
@@ -207,9 +207,9 @@
       "title": "Hotaru no Yomeiri: Choitashi",
       "score": null,
       "mal_id": 65184,
-      "latest": 11,
-      "next_episode": 12,
-      "next_airing_at": 1798448400,
+      "latest": null,
+      "next_episode": null,
+      "next_airing_at": null,
       "latest_episode_aired": null,
       "origin": "anilist"
     },

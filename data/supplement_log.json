@@ -1,42 +1,6 @@
 {
   "entries": [
     {
-      "mal_id": 63292,
-      "slug": "recommended-full-clearing-another-world-under-a-goddess-with-zero-believers-20261128",
-      "kind": "offrank",
-      "posted_at": "2026-11-28T00:48:16Z"
-    },
-    {
-      "mal_id": 59787,
-      "slug": "recommended-romelia-war-chronicle-20261128",
-      "kind": "offrank",
-      "posted_at": "2026-11-28T00:49:12Z"
-    },
-    {
-      "mal_id": 58518,
-      "slug": "recommended-sasaki-and-peeps-season-2-20261128",
-      "kind": "offrank",
-      "posted_at": "2026-11-28T00:50:41Z"
-    },
-    {
-      "mal_id": 61153,
-      "slug": "recommended-a-tale-of-the-secret-saint-20261128",
-      "kind": "offrank",
-      "posted_at": "2026-11-28T01:45:24Z"
-    },
-    {
-      "mal_id": 63337,
-      "slug": "recommended-fx-fighter-kurumi-chan-20261128",
-      "kind": "offrank",
-      "posted_at": "2026-11-28T01:47:11Z"
-    },
-    {
-      "mal_id": 61014,
-      "slug": "recommended-a-certain-dark-item-20261128",
-      "kind": "offrank",
-      "posted_at": "2026-11-28T01:54:20Z"
-    },
-    {
       "mal_id": 64084,
       "slug": "recommended-the-world-s-strongest-witch-20261128",
       "kind": "offrank",
@@ -467,7 +431,25 @@
       "slug": "recommended-spiritual-realm-walker",
       "kind": "offrank",
       "posted_at": "2026-12-27T22:45:40Z"
+    },
+    {
+      "mal_id": 64455,
+      "slug": "recommended-tales-of-demon-and-god-10th-season",
+      "kind": "offrank",
+      "posted_at": "2026-12-28T09:40:36Z"
+    },
+    {
+      "mal_id": 61153,
+      "slug": "recommended-a-tale-of-the-secret-saint-20261228",
+      "kind": "offrank",
+      "posted_at": "2026-12-28T09:41:54Z"
+    },
+    {
+      "mal_id": 63337,
+      "slug": "recommended-fx-fighter-kurumi-chan-20261228",
+      "kind": "offrank",
+      "posted_at": "2026-12-28T09:42:47Z"
     }
   ],
-  "updated_at": "2026-12-27T22:45:40Z"
+  "updated_at": "2026-12-28T09:42:47Z"
 }
