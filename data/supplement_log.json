@@ -1,54 +1,6 @@
 {
   "entries": [
     {
-      "mal_id": 64084,
-      "slug": "recommended-the-world-s-strongest-witch-20261128",
-      "kind": "offrank",
-      "posted_at": "2026-11-28T10:02:31Z"
-    },
-    {
-      "mal_id": 62484,
-      "slug": "recommended-chitose-is-in-the-ramune-bottle-part-2-20261128",
-      "kind": "offrank",
-      "posted_at": "2026-11-28T10:10:36Z"
-    },
-    {
-      "mal_id": 61999,
-      "slug": "recommended-the-vermilion-mask-20261128",
-      "kind": "offrank",
-      "posted_at": "2026-11-28T10:14:33Z"
-    },
-    {
-      "mal_id": 62753,
-      "slug": "recommended-even-though-i-m-a-super-timid-noble-girl-i-accepted-the-bet-from-my-cu-20261128",
-      "kind": "offrank",
-      "posted_at": "2026-11-28T21:54:32Z"
-    },
-    {
-      "mal_id": 63061,
-      "slug": "recommended-please-excuse-my-younger-brothers-20261128",
-      "kind": "offrank",
-      "posted_at": "2026-11-28T21:56:16Z"
-    },
-    {
-      "mal_id": 59204,
-      "slug": "recommended-magic-knight-rayearth-2026-20261128",
-      "kind": "offrank",
-      "posted_at": "2026-11-28T23:12:59Z"
-    },
-    {
-      "mal_id": 64503,
-      "slug": "recommended-mission-yozakura-family-season-2-part-2-20261128",
-      "kind": "offrank",
-      "posted_at": "2026-11-28T23:18:26Z"
-    },
-    {
-      "mal_id": 62524,
-      "slug": "recommended-i-m-looking-for-a-zombie-20261128",
-      "kind": "offrank",
-      "posted_at": "2026-11-28T23:22:45Z"
-    },
-    {
       "mal_id": 63751,
       "slug": "recommended-tank-chair-20261129",
       "kind": "offrank",
@@ -449,7 +401,25 @@
       "slug": "recommended-fx-fighter-kurumi-chan-20261228",
       "kind": "offrank",
       "posted_at": "2026-12-28T09:42:47Z"
+    },
+    {
+      "mal_id": 64430,
+      "slug": "recommended-yuruyuru-zukan",
+      "kind": "offrank",
+      "posted_at": "2026-12-28T23:56:48Z"
+    },
+    {
+      "mal_id": 62484,
+      "slug": "recommended-chitose-is-in-the-ramune-bottle-part-2-20261228",
+      "kind": "offrank",
+      "posted_at": "2026-12-28T23:57:14Z"
+    },
+    {
+      "mal_id": 62753,
+      "slug": "recommended-even-though-i-m-a-super-timid-noble-girl-i-accepted-the-bet-from-my-cu-20261228",
+      "kind": "offrank",
+      "posted_at": "2026-12-28T23:57:42Z"
     }
   ],
-  "updated_at": "2026-12-28T09:42:47Z"
+  "updated_at": "2026-12-28T23:57:42Z"
 }
