@@ -1,6 +1,6 @@
 {
   "season": "2026-SUMMER",
-  "updated_at": "2026-12-29T09:16:14Z",
+  "updated_at": "2026-12-29T21:26:01Z",
   "anime": {
     "59193": {
       "title": "Mushoku Tensei: Jobless Reincarnation Season 3",
@@ -2439,6 +2439,16 @@
           "slug": "hotaru-no-yomeiri-choitashi-ep11",
           "source": "gemini",
           "generated_at": "2026-12-27T21:36:42Z"
+        }
+      }
+    },
+    "62218": {
+      "title": "The Guardian of Daxia",
+      "episodes": {
+        "28": {
+          "slug": "the-guardian-of-daxia-ep28",
+          "source": "gemini",
+          "generated_at": "2026-12-29T21:25:49Z"
         }
       }
     }

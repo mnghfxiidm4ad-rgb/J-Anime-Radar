@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "mal_id": 63489,
-      "slug": "recommended-red-river-20261129",
-      "kind": "offrank",
-      "posted_at": "2026-11-29T10:17:53Z"
-    },
-    {
       "mal_id": 62907,
       "slug": "recommended-uncle-s-obsession-with-cute-things-20261129",
       "kind": "offrank",
@@ -425,7 +419,19 @@
       "slug": "recommended-tales-of-herding-gods",
       "kind": "offrank",
       "posted_at": "2026-12-29T09:17:56Z"
+    },
+    {
+      "mal_id": 65079,
+      "slug": "recommended-delivery-kitten-unyan",
+      "kind": "offrank",
+      "posted_at": "2026-12-29T21:27:45Z"
+    },
+    {
+      "mal_id": 63489,
+      "slug": "recommended-red-river-20261229",
+      "kind": "offrank",
+      "posted_at": "2026-12-29T21:29:35Z"
     }
   ],
-  "updated_at": "2026-12-29T09:17:56Z"
+  "updated_at": "2026-12-29T21:29:35Z"
 }
