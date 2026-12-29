@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "mal_id": 63751,
-      "slug": "recommended-tank-chair-20261129",
-      "kind": "offrank",
-      "posted_at": "2026-11-29T00:09:01Z"
-    },
-    {
-      "mal_id": 54344,
-      "slug": "recommended-magical-girl-raising-project-restart",
-      "kind": "offrank",
-      "posted_at": "2026-11-29T00:10:15Z"
-    },
-    {
-      "mal_id": 61140,
-      "slug": "recommended-suikoden-the-anime-20261129",
-      "kind": "offrank",
-      "posted_at": "2026-11-29T00:17:29Z"
-    },
-    {
       "mal_id": 63489,
       "slug": "recommended-red-river-20261129",
       "kind": "offrank",
@@ -419,7 +401,25 @@
       "slug": "recommended-even-though-i-m-a-super-timid-noble-girl-i-accepted-the-bet-from-my-cu-20261228",
       "kind": "offrank",
       "posted_at": "2026-12-28T23:57:42Z"
+    },
+    {
+      "mal_id": 63061,
+      "slug": "recommended-please-excuse-my-younger-brothers-20261229",
+      "kind": "offrank",
+      "posted_at": "2026-12-29T01:29:53Z"
+    },
+    {
+      "mal_id": 63751,
+      "slug": "recommended-tank-chair-20261229",
+      "kind": "offrank",
+      "posted_at": "2026-12-29T01:32:08Z"
+    },
+    {
+      "mal_id": 54344,
+      "slug": "recommended-magical-girl-raising-project-restart-20261229",
+      "kind": "offrank",
+      "posted_at": "2026-12-29T01:35:18Z"
     }
   ],
-  "updated_at": "2026-12-28T23:57:42Z"
+  "updated_at": "2026-12-29T01:35:18Z"
 }
