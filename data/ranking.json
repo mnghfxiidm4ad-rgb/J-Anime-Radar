@@ -2,14 +2,14 @@
   "source": "anilist",
   "source_label": "AniList popularity among currently airing TV/ONA, including 2-cour titles that started last season. Not a Japanese TV ratings chart.",
   "desk_size": 30,
-  "updated_at": "2026-12-29T02:07:13Z",
+  "updated_at": "2026-12-29T09:16:14Z",
   "items": [
     {
       "rank": 1,
       "title": "Nia Liston: The Merciless Maiden",
       "score": 73,
       "mal_id": 63382,
-      "latest": 12,
+      "latest": null,
       "next_episode": 13,
       "next_airing_at": 1799151900,
       "latest_episode_aired": null,
@@ -86,7 +86,7 @@
       "title": "Suikoden",
       "score": 56,
       "mal_id": 61140,
-      "latest": 12,
+      "latest": null,
       "next_episode": 13,
       "next_airing_at": 1799159400,
       "latest_episode_aired": null,
@@ -161,7 +161,7 @@
     {
       "rank": 15,
       "title": "Fanren Xiu Xian Zhuan Di Wu Ji",
-      "score": 76,
+      "score": 77,
       "mal_id": 63240,
       "latest": 30,
       "next_episode": 31,
@@ -193,17 +193,6 @@
     },
     {
       "rank": 18,
-      "title": "Hotaru no Yomeiri: Choitashi",
-      "score": null,
-      "mal_id": 65184,
-      "latest": null,
-      "next_episode": null,
-      "next_airing_at": null,
-      "latest_episode_aired": null,
-      "origin": "anilist"
-    },
-    {
-      "rank": 19,
       "title": "GuAn",
       "score": 68,
       "mal_id": 62789,
@@ -214,7 +203,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 20,
+      "rank": 19,
       "title": "Oushun Jogakuen no Danyuu",
       "score": 57,
       "mal_id": 214551,
@@ -225,7 +214,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 21,
+      "rank": 20,
       "title": "Oriental Martial Academy",
       "score": 56,
       "mal_id": 62707,
@@ -236,7 +225,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 22,
+      "rank": 21,
       "title": "The Guardian of Daxia",
       "score": null,
       "mal_id": 62218,
@@ -247,13 +236,24 @@
       "origin": "anilist"
     },
     {
-      "rank": 23,
+      "rank": 22,
       "title": "Sirotan",
       "score": null,
       "mal_id": 63901,
       "latest": null,
       "next_episode": null,
       "next_airing_at": null,
+      "latest_episode_aired": null,
+      "origin": "anilist"
+    },
+    {
+      "rank": 23,
+      "title": "Wu Dong Qiankun 7",
+      "score": null,
+      "mal_id": 62717,
+      "latest": 7,
+      "next_episode": 8,
+      "next_airing_at": 1798941600,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
@@ -270,12 +270,12 @@
     },
     {
       "rank": 25,
-      "title": "Wu Dong Qiankun 7",
+      "title": "Spiritual Realm Walker",
       "score": null,
-      "mal_id": 62717,
-      "latest": 7,
-      "next_episode": 8,
-      "next_airing_at": 1798941600,
+      "mal_id": 62734,
+      "latest": null,
+      "next_episode": null,
+      "next_airing_at": null,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
@@ -303,17 +303,6 @@
     },
     {
       "rank": 28,
-      "title": "Spiritual Realm Walker",
-      "score": null,
-      "mal_id": 62734,
-      "latest": null,
-      "next_episode": null,
-      "next_airing_at": null,
-      "latest_episode_aired": null,
-      "origin": "anilist"
-    },
-    {
-      "rank": 29,
       "title": "Yao Shen Ji 10",
       "score": null,
       "mal_id": 64455,
@@ -324,13 +313,24 @@
       "origin": "anilist"
     },
     {
-      "rank": 30,
+      "rank": 29,
       "title": "Yuruyuru Zukan",
       "score": null,
       "mal_id": 64430,
       "latest": 13,
       "next_episode": 14,
       "next_airing_at": 1798927200,
+      "latest_episode_aired": null,
+      "origin": "anilist"
+    },
+    {
+      "rank": 30,
+      "title": "Mu Shen Ji 5",
+      "score": null,
+      "mal_id": 59953,
+      "latest": null,
+      "next_episode": null,
+      "next_airing_at": null,
       "latest_episode_aired": null,
       "origin": "anilist"
     }
