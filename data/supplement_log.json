@@ -1,18 +1,6 @@
 {
   "entries": [
     {
-      "mal_id": 30,
-      "slug": "recommended-neon-genesis-evangelion-20261130",
-      "kind": "archive",
-      "posted_at": "2026-11-30T11:41:00Z"
-    },
-    {
-      "mal_id": 5114,
-      "slug": "recommended-fullmetal-alchemist-brotherhood-20261130",
-      "kind": "archive",
-      "posted_at": "2026-11-30T11:57:46Z"
-    },
-    {
       "mal_id": 9253,
       "slug": "recommended-steins-gate-20261201",
       "kind": "archive",
@@ -413,7 +401,25 @@
       "slug": "recommended-cowboy-bebop-20261230",
       "kind": "archive",
       "posted_at": "2026-12-30T09:10:28Z"
+    },
+    {
+      "mal_id": 64717,
+      "slug": "recommended-yuusanchi-from-yuu-hachi",
+      "kind": "offrank",
+      "posted_at": "2026-12-30T20:52:38Z"
+    },
+    {
+      "mal_id": 30,
+      "slug": "recommended-neon-genesis-evangelion-20261230",
+      "kind": "archive",
+      "posted_at": "2026-12-30T20:53:19Z"
+    },
+    {
+      "mal_id": 5114,
+      "slug": "recommended-fullmetal-alchemist-brotherhood-20261230",
+      "kind": "archive",
+      "posted_at": "2026-12-30T20:55:28Z"
     }
   ],
-  "updated_at": "2026-12-30T09:10:28Z"
+  "updated_at": "2026-12-30T20:55:28Z"
 }

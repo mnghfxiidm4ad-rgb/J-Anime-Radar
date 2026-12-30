@@ -2,7 +2,7 @@
   "source": "anilist",
   "source_label": "AniList popularity among currently airing TV/ONA, including 2-cour titles that started last season. Not a Japanese TV ratings chart.",
   "desk_size": 30,
-  "updated_at": "2026-12-30T09:09:42Z",
+  "updated_at": "2026-12-30T20:50:21Z",
   "items": [
     {
       "rank": 1,
@@ -28,19 +28,8 @@
     },
     {
       "rank": 3,
-      "title": "The Detective Is Already Dead Season 2",
-      "score": 69,
-      "mal_id": 52480,
-      "latest": 12,
-      "next_episode": 13,
-      "next_airing_at": 1798633800,
-      "latest_episode_aired": null,
-      "origin": "anilist"
-    },
-    {
-      "rank": 4,
       "title": "Devils' Crest",
-      "score": 52,
+      "score": 51,
       "mal_id": 63045,
       "latest": 9,
       "next_episode": 10,
@@ -49,18 +38,18 @@
       "origin": "anilist"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "Magic Knight Rayearth (2026)",
       "score": 68,
       "mal_id": 59204,
-      "latest": null,
+      "latest": 10,
       "next_episode": 11,
       "next_airing_at": 1799246700,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "DemVAMPS",
       "score": 66,
       "mal_id": 65170,
@@ -71,7 +60,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "The Seven Knights of the Marronnier Kingdom",
       "score": 72,
       "mal_id": 64326,
@@ -82,7 +71,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "Suikoden",
       "score": 56,
       "mal_id": 61140,
@@ -93,7 +82,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "From Far Away",
       "score": 71,
       "mal_id": 63753,
@@ -104,7 +93,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "Umayuru: Full Gate!",
       "score": 71,
       "mal_id": 64867,
@@ -115,7 +104,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "title": "KERORO☆",
       "score": 59,
       "mal_id": 63157,
@@ -126,7 +115,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "title": "Yi Nian Yongheng 4",
       "score": 71,
       "mal_id": 62248,
@@ -137,7 +126,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "title": "Beyond Time's Gaze 2",
       "score": 77,
       "mal_id": 64398,
@@ -148,7 +137,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "title": "Fanren Xiu Xian Zhuan Di Wu Ji",
       "score": 77,
       "mal_id": 63240,
@@ -159,7 +148,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "title": "Pan Dorobou",
       "score": 53,
       "mal_id": 62039,
@@ -170,7 +159,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 16,
+      "rank": 15,
       "title": "A Good Day to Ascend",
       "score": 66,
       "mal_id": 61619,
@@ -181,7 +170,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 17,
+      "rank": 16,
       "title": "GuAn",
       "score": 68,
       "mal_id": 62789,
@@ -192,7 +181,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "title": "Oushun Jogakuen no Danyuu",
       "score": 57,
       "mal_id": 214551,
@@ -203,7 +192,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 19,
+      "rank": 18,
       "title": "The Guardian of Daxia",
       "score": null,
       "mal_id": 62218,
@@ -214,7 +203,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 20,
+      "rank": 19,
       "title": "Oriental Martial Academy",
       "score": 56,
       "mal_id": 62707,
@@ -225,7 +214,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 21,
+      "rank": 20,
       "title": "Sirotan",
       "score": null,
       "mal_id": 63901,
@@ -236,7 +225,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 22,
+      "rank": 21,
       "title": "Wu Dong Qiankun 7",
       "score": null,
       "mal_id": 62717,
@@ -247,7 +236,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 23,
+      "rank": 22,
       "title": "Duel Masters LOST: Danzai no Shounen",
       "score": null,
       "mal_id": 64848,
@@ -258,7 +247,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 24,
+      "rank": 23,
       "title": "Spiritual Realm Walker",
       "score": null,
       "mal_id": 62734,
@@ -269,7 +258,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 25,
+      "rank": 24,
       "title": "Fate/Grand Order: Fujimaru Ritsuka wa Wakaranai Season 4",
       "score": null,
       "mal_id": 64725,
@@ -280,7 +269,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 26,
+      "rank": 25,
       "title": "Pan no Akachan (TV)",
       "score": null,
       "mal_id": 64210,
@@ -291,7 +280,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 27,
+      "rank": 26,
       "title": "Yao Shen Ji 10",
       "score": null,
       "mal_id": 64455,
@@ -302,7 +291,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 28,
+      "rank": 27,
       "title": "Mu Shen Ji 5",
       "score": null,
       "mal_id": 59953,
@@ -313,7 +302,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 29,
+      "rank": 28,
       "title": "Yuruyuru Zukan",
       "score": null,
       "mal_id": 64430,
@@ -324,10 +313,21 @@
       "origin": "anilist"
     },
     {
-      "rank": 30,
+      "rank": 29,
       "title": "Delivery Kitten Unyan (2026)",
       "score": null,
       "mal_id": 65079,
+      "latest": null,
+      "next_episode": null,
+      "next_airing_at": null,
+      "latest_episode_aired": null,
+      "origin": "anilist"
+    },
+    {
+      "rank": 30,
+      "title": "YU-SANCHi! from YU-HACHi",
+      "score": null,
+      "mal_id": 64717,
       "latest": null,
       "next_episode": null,
       "next_airing_at": null,
