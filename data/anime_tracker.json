@@ -1,6 +1,6 @@
 {
   "season": "2026-SUMMER",
-  "updated_at": "2026-12-29T23:58:14Z",
+  "updated_at": "2026-12-30T09:09:42Z",
   "anime": {
     "59193": {
       "title": "Mushoku Tensei: Jobless Reincarnation Season 3",
@@ -2399,6 +2399,11 @@
           "slug": "yi-nian-yongheng-4-ep25",
           "source": "gemini",
           "generated_at": "2026-12-26T21:10:04Z"
+        },
+        "26": {
+          "slug": "yi-nian-yongheng-4-ep26",
+          "source": "gemini",
+          "generated_at": "2026-12-30T09:08:41Z"
         }
       }
     },
@@ -2449,6 +2454,11 @@
           "slug": "the-guardian-of-daxia-ep28",
           "source": "gemini",
           "generated_at": "2026-12-29T21:25:49Z"
+        },
+        "29": {
+          "slug": "the-guardian-of-daxia-ep29",
+          "source": "gemini",
+          "generated_at": "2026-12-30T09:09:30Z"
         }
       }
     }

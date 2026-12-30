@@ -2,7 +2,7 @@
   "source": "anilist",
   "source_label": "AniList popularity among currently airing TV/ONA, including 2-cour titles that started last season. Not a Japanese TV ratings chart.",
   "desk_size": 30,
-  "updated_at": "2026-12-29T23:58:14Z",
+  "updated_at": "2026-12-30T09:09:42Z",
   "items": [
     {
       "rank": 1,
@@ -53,7 +53,7 @@
       "title": "Magic Knight Rayearth (2026)",
       "score": 68,
       "mal_id": 59204,
-      "latest": 10,
+      "latest": null,
       "next_episode": 11,
       "next_airing_at": 1799246700,
       "latest_episode_aired": null,
@@ -110,7 +110,7 @@
       "mal_id": 64867,
       "latest": 13,
       "next_episode": 14,
-      "next_airing_at": 1798977600,
+      "next_airing_at": 1800187200,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
@@ -130,9 +130,9 @@
       "title": "Yi Nian Yongheng 4",
       "score": 71,
       "mal_id": 62248,
-      "latest": 25,
-      "next_episode": 26,
-      "next_airing_at": 1798596000,
+      "latest": 26,
+      "next_episode": 27,
+      "next_airing_at": 1799200800,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
@@ -204,23 +204,23 @@
     },
     {
       "rank": 19,
+      "title": "The Guardian of Daxia",
+      "score": null,
+      "mal_id": 62218,
+      "latest": 29,
+      "next_episode": 30,
+      "next_airing_at": 1798682400,
+      "latest_episode_aired": null,
+      "origin": "anilist"
+    },
+    {
+      "rank": 20,
       "title": "Oriental Martial Academy",
       "score": 56,
       "mal_id": 62707,
       "latest": null,
       "next_episode": null,
       "next_airing_at": null,
-      "latest_episode_aired": null,
-      "origin": "anilist"
-    },
-    {
-      "rank": 20,
-      "title": "The Guardian of Daxia",
-      "score": null,
-      "mal_id": 62218,
-      "latest": 28,
-      "next_episode": 29,
-      "next_airing_at": 1798596000,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
@@ -303,23 +303,23 @@
     },
     {
       "rank": 28,
-      "title": "Yuruyuru Zukan",
-      "score": null,
-      "mal_id": 64430,
-      "latest": 13,
-      "next_episode": 14,
-      "next_airing_at": 1798927200,
-      "latest_episode_aired": null,
-      "origin": "anilist"
-    },
-    {
-      "rank": 29,
       "title": "Mu Shen Ji 5",
       "score": null,
       "mal_id": 59953,
       "latest": null,
       "next_episode": null,
       "next_airing_at": null,
+      "latest_episode_aired": null,
+      "origin": "anilist"
+    },
+    {
+      "rank": 29,
+      "title": "Yuruyuru Zukan",
+      "score": null,
+      "mal_id": 64430,
+      "latest": 13,
+      "next_episode": 14,
+      "next_airing_at": 1798927200,
       "latest_episode_aired": null,
       "origin": "anilist"
     },

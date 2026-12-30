@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "mal_id": 64326,
-      "slug": "recommended-the-seven-knights-of-the-marronnier-kingdom-20261130",
-      "kind": "offrank",
-      "posted_at": "2026-11-30T01:02:51Z"
-    },
-    {
-      "mal_id": 64505,
-      "slug": "recommended-ace-of-diamond-act-ii-season-2-part-2-20261130",
-      "kind": "offrank",
-      "posted_at": "2026-11-30T01:16:41Z"
-    },
-    {
-      "mal_id": 1,
-      "slug": "recommended-cowboy-bebop-20261130",
-      "kind": "archive",
-      "posted_at": "2026-11-30T01:23:50Z"
-    },
-    {
       "mal_id": 30,
       "slug": "recommended-neon-genesis-evangelion-20261130",
       "kind": "archive",
@@ -425,7 +407,13 @@
       "slug": "recommended-super-psychic-policeman-chojo-20261230",
       "kind": "offrank",
       "posted_at": "2026-12-30T00:08:46Z"
+    },
+    {
+      "mal_id": 1,
+      "slug": "recommended-cowboy-bebop-20261230",
+      "kind": "archive",
+      "posted_at": "2026-12-30T09:10:28Z"
     }
   ],
-  "updated_at": "2026-12-30T00:08:46Z"
+  "updated_at": "2026-12-30T09:10:28Z"
 }
