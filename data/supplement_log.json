@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "mal_id": 62907,
-      "slug": "recommended-uncle-s-obsession-with-cute-things-20261129",
-      "kind": "offrank",
-      "posted_at": "2026-11-29T23:21:23Z"
-    },
-    {
-      "mal_id": 62696,
-      "slug": "recommended-super-psychic-policeman-chojo-20261129",
-      "kind": "offrank",
-      "posted_at": "2026-11-29T23:23:32Z"
-    },
-    {
-      "mal_id": 63753,
-      "slug": "recommended-from-far-away-20261129",
-      "kind": "offrank",
-      "posted_at": "2026-11-29T23:26:08Z"
-    },
-    {
       "mal_id": 64326,
       "slug": "recommended-the-seven-knights-of-the-marronnier-kingdom-20261130",
       "kind": "offrank",
@@ -431,7 +413,19 @@
       "slug": "recommended-red-river-20261229",
       "kind": "offrank",
       "posted_at": "2026-12-29T21:29:35Z"
+    },
+    {
+      "mal_id": 62907,
+      "slug": "recommended-uncle-s-obsession-with-cute-things-20261230",
+      "kind": "offrank",
+      "posted_at": "2026-12-30T00:03:42Z"
+    },
+    {
+      "mal_id": 62696,
+      "slug": "recommended-super-psychic-policeman-chojo-20261230",
+      "kind": "offrank",
+      "posted_at": "2026-12-30T00:08:46Z"
     }
   ],
-  "updated_at": "2026-12-29T21:29:35Z"
+  "updated_at": "2026-12-30T00:08:46Z"
 }
