@@ -2,7 +2,7 @@
   "source": "anilist",
   "source_label": "AniList popularity among currently airing TV/ONA, including 2-cour titles that started last season. Not a Japanese TV ratings chart.",
   "desk_size": 30,
-  "updated_at": "2026-12-31T09:05:18Z",
+  "updated_at": "2026-12-31T21:00:57Z",
   "items": [
     {
       "rank": 1,
@@ -117,7 +117,7 @@
     {
       "rank": 11,
       "title": "Yi Nian Yongheng 4",
-      "score": 71,
+      "score": 72,
       "mal_id": 62248,
       "latest": 26,
       "next_episode": 27,
@@ -204,12 +204,12 @@
     },
     {
       "rank": 19,
-      "title": "Oriental Martial Academy",
-      "score": 56,
-      "mal_id": 62707,
-      "latest": null,
-      "next_episode": null,
-      "next_airing_at": null,
+      "title": "Wu Dong Qiankun 7",
+      "score": null,
+      "mal_id": 62717,
+      "latest": 7,
+      "next_episode": 8,
+      "next_airing_at": 1798941600,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
@@ -226,17 +226,6 @@
     },
     {
       "rank": 21,
-      "title": "Wu Dong Qiankun 7",
-      "score": null,
-      "mal_id": 62717,
-      "latest": 7,
-      "next_episode": 8,
-      "next_airing_at": 1798941600,
-      "latest_episode_aired": null,
-      "origin": "anilist"
-    },
-    {
-      "rank": 22,
       "title": "Duel Masters LOST: Danzai no Shounen",
       "score": null,
       "mal_id": 64848,
@@ -247,7 +236,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 23,
+      "rank": 22,
       "title": "Spiritual Realm Walker",
       "score": null,
       "mal_id": 62734,
@@ -258,7 +247,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 24,
+      "rank": 23,
       "title": "Fate/Grand Order: Fujimaru Ritsuka wa Wakaranai Season 4",
       "score": null,
       "mal_id": 64725,
@@ -269,7 +258,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 25,
+      "rank": 24,
       "title": "Pan no Akachan (TV)",
       "score": null,
       "mal_id": 64210,
@@ -280,7 +269,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 26,
+      "rank": 25,
       "title": "Yao Shen Ji 10",
       "score": null,
       "mal_id": 64455,
@@ -291,7 +280,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 27,
+      "rank": 26,
       "title": "Mu Shen Ji 5",
       "score": null,
       "mal_id": 59953,
@@ -302,7 +291,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 28,
+      "rank": 27,
       "title": "Yuruyuru Zukan",
       "score": null,
       "mal_id": 64430,
@@ -313,7 +302,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 29,
+      "rank": 28,
       "title": "Delivery Kitten Unyan (2026)",
       "score": null,
       "mal_id": 65079,
@@ -324,13 +313,24 @@
       "origin": "anilist"
     },
     {
-      "rank": 30,
+      "rank": 29,
       "title": "YU-SANCHi! from YU-HACHi",
       "score": null,
       "mal_id": 64717,
       "latest": null,
       "next_episode": null,
       "next_airing_at": null,
+      "latest_episode_aired": null,
+      "origin": "anilist"
+    },
+    {
+      "rank": 30,
+      "title": "PetitCure: Precure Fairies Season 4",
+      "score": null,
+      "mal_id": 65095,
+      "latest": 14,
+      "next_episode": 15,
+      "next_airing_at": 1799314200,
       "latest_episode_aired": null,
       "origin": "anilist"
     }
