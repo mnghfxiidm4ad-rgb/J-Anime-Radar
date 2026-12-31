@@ -2,7 +2,7 @@
   "source": "anilist",
   "source_label": "AniList popularity among currently airing TV/ONA, including 2-cour titles that started last season. Not a Japanese TV ratings chart.",
   "desk_size": 30,
-  "updated_at": "2026-12-31T00:12:16Z",
+  "updated_at": "2026-12-31T09:05:18Z",
   "items": [
     {
       "rank": 1,
@@ -196,9 +196,9 @@
       "title": "The Guardian of Daxia",
       "score": null,
       "mal_id": 62218,
-      "latest": 29,
-      "next_episode": 30,
-      "next_airing_at": 1798682400,
+      "latest": 30,
+      "next_episode": 31,
+      "next_airing_at": 1799200800,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
