@@ -1,6 +1,6 @@
 {
   "season": "2026-SUMMER",
-  "updated_at": "2027-01-01T09:47:40Z",
+  "updated_at": "2027-01-01T21:28:16Z",
   "anime": {
     "59193": {
       "title": "Mushoku Tensei: Jobless Reincarnation Season 3",
@@ -2249,6 +2249,11 @@
           "slug": "devils-crest-ep9",
           "source": "gemini",
           "generated_at": "2026-12-25T20:04:04Z"
+        },
+        "10": {
+          "slug": "devils-crest-ep10",
+          "source": "gemini",
+          "generated_at": "2027-01-01T21:28:04Z"
         }
       }
     },
@@ -2534,6 +2539,46 @@
           "slug": "huo-wang-ep6",
           "source": "gemini",
           "generated_at": "2027-01-01T09:47:28Z"
+        }
+      }
+    },
+    "65053": {
+      "title": "Shin Oishinbo",
+      "episodes": {
+        "1": {
+          "slug": "shin-oishinbo-ep1",
+          "source": "gemini",
+          "generated_at": "2027-01-01T21:25:20Z"
+        }
+      }
+    },
+    "57990": {
+      "title": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
+      "episodes": {
+        "1": {
+          "slug": "zombie-no-afureta-sekai-de-ore-dake-ga-osowarenai-ep1",
+          "source": "gemini",
+          "generated_at": "2027-01-01T21:26:04Z"
+        }
+      }
+    },
+    "65323": {
+      "title": "Spirit Circle",
+      "episodes": {
+        "7": {
+          "slug": "spirit-circle-ep7",
+          "source": "gemini",
+          "generated_at": "2027-01-01T21:26:40Z"
+        }
+      }
+    },
+    "63476": {
+      "title": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
+      "episodes": {
+        "1": {
+          "slug": "the-final-boss-prince-is-somehow-obsessed-with-the-chubby-villainess-reincarnate-ep1",
+          "source": "gemini",
+          "generated_at": "2027-01-01T21:27:20Z"
         }
       }
     }

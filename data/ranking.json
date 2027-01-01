@@ -2,7 +2,7 @@
   "source": "anilist",
   "source_label": "AniList popularity among currently airing TV/ONA, including 2-cour titles that started last season. Not a Japanese TV ratings chart.",
   "desk_size": 30,
-  "updated_at": "2027-01-01T09:47:40Z",
+  "updated_at": "2027-01-01T21:28:16Z",
   "items": [
     {
       "rank": 1,
@@ -31,9 +31,9 @@
       "title": "Devils' Crest",
       "score": 51,
       "mal_id": 63045,
-      "latest": 9,
-      "next_episode": 10,
-      "next_airing_at": 1798804800,
+      "latest": 10,
+      "next_episode": 11,
+      "next_airing_at": 1799409600,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
@@ -64,7 +64,7 @@
       "title": "Spirit Circle",
       "score": 76,
       "mal_id": 65323,
-      "latest": null,
+      "latest": 7,
       "next_episode": 8,
       "next_airing_at": 1799418600,
       "latest_episode_aired": null,
@@ -127,6 +127,28 @@
     },
     {
       "rank": 12,
+      "title": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
+      "score": null,
+      "mal_id": 63476,
+      "latest": 1,
+      "next_episode": 2,
+      "next_airing_at": 1799415000,
+      "latest_episode_aired": null,
+      "origin": "anilist"
+    },
+    {
+      "rank": 13,
+      "title": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
+      "score": null,
+      "mal_id": 57990,
+      "latest": 1,
+      "next_episode": 2,
+      "next_airing_at": 1799424000,
+      "latest_episode_aired": null,
+      "origin": "anilist"
+    },
+    {
+      "rank": 14,
       "title": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
       "score": 69,
       "mal_id": 60348,
@@ -137,7 +159,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 13,
+      "rank": 15,
       "title": "Umayuru: Full Gate!",
       "score": 71,
       "mal_id": 64867,
@@ -148,18 +170,18 @@
       "origin": "anilist"
     },
     {
-      "rank": 14,
+      "rank": 16,
       "title": "KERORO☆",
       "score": 59,
       "mal_id": 63157,
-      "latest": 12,
+      "latest": null,
       "next_episode": 13,
       "next_airing_at": 1799454600,
       "latest_episode_aired": null,
       "origin": "anilist"
     },
     {
-      "rank": 15,
+      "rank": 17,
       "title": "Huo Wang",
       "score": 66,
       "mal_id": 59637,
@@ -170,7 +192,18 @@
       "origin": "anilist"
     },
     {
-      "rank": 16,
+      "rank": 18,
+      "title": "Shin Oishinbo",
+      "score": null,
+      "mal_id": 65053,
+      "latest": 1,
+      "next_episode": 2,
+      "next_airing_at": 1799427600,
+      "latest_episode_aired": null,
+      "origin": "anilist"
+    },
+    {
+      "rank": 19,
       "title": "Pan Dorobou",
       "score": 53,
       "mal_id": 62039,
@@ -181,7 +214,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 17,
+      "rank": 20,
       "title": "Star Gate",
       "score": null,
       "mal_id": 168102,
@@ -192,7 +225,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 18,
+      "rank": 21,
       "title": "RAKSHASA STREET 5",
       "score": null,
       "mal_id": 62958,
@@ -203,7 +236,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 19,
+      "rank": 22,
       "title": "The Guardian of Daxia",
       "score": null,
       "mal_id": 62218,
@@ -214,7 +247,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 20,
+      "rank": 23,
       "title": "Wu Dong Qiankun 7",
       "score": null,
       "mal_id": 62717,
@@ -225,7 +258,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 21,
+      "rank": 24,
       "title": "Sirotan",
       "score": null,
       "mal_id": 63901,
@@ -236,7 +269,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 22,
+      "rank": 25,
       "title": "Duel Masters LOST: Danzai no Shounen",
       "score": null,
       "mal_id": 64848,
@@ -247,7 +280,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 23,
+      "rank": 26,
       "title": "Three-Body Animated Anthology: Parallel Realms",
       "score": null,
       "mal_id": 65529,
@@ -258,7 +291,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 24,
+      "rank": 27,
       "title": "Spiritual Realm Walker",
       "score": null,
       "mal_id": 62734,
@@ -269,7 +302,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 25,
+      "rank": 28,
       "title": "Warriors Brisk in Snow",
       "score": null,
       "mal_id": 62740,
@@ -280,7 +313,7 @@
       "origin": "anilist"
     },
     {
-      "rank": 26,
+      "rank": 29,
       "title": "The First Order 2",
       "score": null,
       "mal_id": 62945,
@@ -291,43 +324,10 @@
       "origin": "anilist"
     },
     {
-      "rank": 27,
+      "rank": 30,
       "title": "Mu Shen Ji 5",
       "score": null,
       "mal_id": 59953,
-      "latest": null,
-      "next_episode": null,
-      "next_airing_at": null,
-      "latest_episode_aired": null,
-      "origin": "anilist"
-    },
-    {
-      "rank": 28,
-      "title": "Yuruyuru Zukan",
-      "score": null,
-      "mal_id": 64430,
-      "latest": 13,
-      "next_episode": 14,
-      "next_airing_at": 1798927200,
-      "latest_episode_aired": null,
-      "origin": "anilist"
-    },
-    {
-      "rank": 29,
-      "title": "Wan Xiang Zhi Wang",
-      "score": null,
-      "mal_id": 61563,
-      "latest": null,
-      "next_episode": null,
-      "next_airing_at": null,
-      "latest_episode_aired": null,
-      "origin": "anilist"
-    },
-    {
-      "rank": 30,
-      "title": "Delivery Kitten Unyan (2026)",
-      "score": null,
-      "mal_id": 65079,
       "latest": null,
       "next_episode": null,
       "next_airing_at": null,
