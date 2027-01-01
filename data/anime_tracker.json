@@ -1,6 +1,6 @@
 {
   "season": "2026-SUMMER",
-  "updated_at": "2026-12-31T23:55:50Z",
+  "updated_at": "2027-01-01T09:47:40Z",
   "anime": {
     "59193": {
       "title": "Mushoku Tensei: Jobless Reincarnation Season 3",
@@ -2474,6 +2474,66 @@
           "slug": "wu-dong-qiankun-7-ep7",
           "source": "gemini",
           "generated_at": "2026-12-31T21:00:45Z"
+        }
+      }
+    },
+    "62958": {
+      "title": "RAKSHASA STREET 5",
+      "episodes": {
+        "4": {
+          "slug": "rakshasa-street-5-ep4",
+          "source": "gemini",
+          "generated_at": "2027-01-01T09:31:02Z"
+        }
+      }
+    },
+    "64467": {
+      "title": "The Fledgling Demon Lord's Starter Shop",
+      "episodes": {
+        "1": {
+          "slug": "the-fledgling-demon-lord-s-starter-shop-ep1",
+          "source": "gemini",
+          "generated_at": "2027-01-01T09:34:09Z"
+        }
+      }
+    },
+    "168102": {
+      "title": "Star Gate",
+      "episodes": {
+        "3": {
+          "slug": "star-gate-ep3",
+          "source": "gemini",
+          "generated_at": "2027-01-01T09:38:05Z"
+        }
+      }
+    },
+    "62978": {
+      "title": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
+      "episodes": {
+        "1": {
+          "slug": "the-reincarnated-elf-left-on-a-journey-to-master-his-magic-and-with-his-extra-li-ep1",
+          "source": "gemini",
+          "generated_at": "2027-01-01T09:42:02Z"
+        }
+      }
+    },
+    "60348": {
+      "title": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
+      "episodes": {
+        "2": {
+          "slug": "disney-twisted-wonderland-the-animation-episode-of-savanaclaw-ep2",
+          "source": "gemini",
+          "generated_at": "2027-01-01T09:44:55Z"
+        }
+      }
+    },
+    "59637": {
+      "title": "Huo Wang",
+      "episodes": {
+        "6": {
+          "slug": "huo-wang-ep6",
+          "source": "gemini",
+          "generated_at": "2027-01-01T09:47:28Z"
         }
       }
     }
