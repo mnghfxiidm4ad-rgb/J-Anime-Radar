@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "mal_id": 22789,
-      "slug": "recommended-barakamon-20261203",
-      "kind": "archive",
-      "posted_at": "2026-12-03T00:30:01Z"
-    },
-    {
       "mal_id": 4181,
       "slug": "recommended-clannad-after-story-20261203",
       "kind": "archive",
@@ -389,7 +383,25 @@
       "slug": "recommended-the-first-order-2",
       "kind": "offrank",
       "posted_at": "2027-01-01T22:56:23Z"
+    },
+    {
+      "mal_id": 62311,
+      "slug": "recommended-bride-of-the-barrier-master",
+      "kind": "offrank",
+      "posted_at": "2027-01-02T00:26:56Z"
+    },
+    {
+      "mal_id": 64439,
+      "slug": "recommended-akane-banashi-season-2",
+      "kind": "offrank",
+      "posted_at": "2027-01-02T00:34:33Z"
+    },
+    {
+      "mal_id": 63215,
+      "slug": "recommended-historie",
+      "kind": "offrank",
+      "posted_at": "2027-01-02T00:39:09Z"
     }
   ],
-  "updated_at": "2027-01-01T22:56:23Z"
+  "updated_at": "2027-01-02T00:39:09Z"
 }
