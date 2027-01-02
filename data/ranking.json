@@ -2,7 +2,7 @@
   "source": "anilist",
   "source_label": "AniList popularity among currently airing TV/ONA, including 2-cour titles that started last season. Not a Japanese TV ratings chart.",
   "desk_size": 30,
-  "updated_at": "2027-01-02T00:19:01Z",
+  "updated_at": "2027-01-02T08:54:01Z",
   "items": [
     {
       "rank": 1,
@@ -97,7 +97,7 @@
       "title": "The Seven Knights of the Marronnier Kingdom",
       "score": 72,
       "mal_id": 64326,
-      "latest": 12,
+      "latest": null,
       "next_episode": 13,
       "next_airing_at": 1799486700,
       "latest_episode_aired": null,
@@ -138,7 +138,7 @@
     },
     {
       "rank": 13,
-      "title": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
+      "title": "In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked",
       "score": null,
       "mal_id": 57990,
       "latest": 1,
@@ -174,7 +174,7 @@
       "title": "KERORO☆",
       "score": 59,
       "mal_id": 63157,
-      "latest": null,
+      "latest": 12,
       "next_episode": 13,
       "next_airing_at": 1799454600,
       "latest_episode_aired": null,
